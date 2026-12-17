@@ -1131,6 +1131,63 @@
       display: block;
     }
 
+    .hero-callout {
+      background: linear-gradient(135deg, rgba(229, 193, 123, 0.10), rgba(0, 255, 136, 0.06));
+      border: 1px solid rgba(229, 193, 123, 0.34);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 24px;
+      font-size: 0.94rem;
+      color: var(--text-1);
+      line-height: 1.65;
+      word-break: keep-all;
+      max-width: 600px;
+    }
+
+    .hero-callout strong {
+      color: var(--gold-bright);
+    }
+
+    .ypp-checker-box {
+      background: #06090E;
+      border: 1px solid rgba(229, 193, 123, 0.35);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 12px;
+    }
+
+    .ypp-input-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .ypp-input-row input {
+      flex: 1;
+      min-width: 180px;
+      padding: 9px 12px;
+      border-radius: 9px;
+      background: #0C1119;
+      border: 1px solid var(--border-strong);
+      color: var(--text-1);
+      font-size: 0.84rem;
+    }
+
+    .addon-banner {
+      margin-top: 16px;
+      padding: 14px 18px;
+      border-radius: 14px;
+      background: rgba(0, 255, 136, 0.06);
+      border: 1px dashed rgba(0, 255, 136, 0.38);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 0.88rem;
+    }
+
     .pricing-badge {
       display: inline-flex;
       align-items: center;
@@ -1603,7 +1660,7 @@
         <div>
           <div class="eyebrow">
             <span class="pulse-dot" aria-hidden="true"></span>
-            <span>월 30만 원 · 30일 수창(YPP) 완성 100% 칼카피 소재 + 원클릭 툴 구독</span>
+            <span>500만 원 시행착오 0% · 하루 1시간 최적화 통합 툴 + 30일 수창 완성</span>
           </div>
 
           <h1>
@@ -1613,31 +1670,35 @@
           </h1>
 
           <p class="hero-sub">
-            특정 1명만 수천만 원 버는 화려한 말 대신, 매일 검증된 100% 칼카피 소재와 툴을 그대로 받아 함께 30일 수창을 완성하고 실측 인증으로 증명합니다.
+            300만 원 고액 강의 + AI 구독료까지 500만 원 깨지지 마세요. 직장인 하루 1시간으로는 불가능한 20시간×6개월 노하우, 제가 갈아 넣은 최적화 시스템을 그대로 갖다 쓰세요.
           </p>
+
+          <div class="hero-callout">
+            <strong>유료 AI·편집 툴 따로 결제할 필요 없이, 이미 최적화된 툴 안에 전부 통합 내장</strong> — 하루 1시간, 소재 골라 하루 1개씩 올리기만 하세요.
+          </div>
 
           <div class="hero-cta-row">
             <button type="button" class="btn btn-primary" onclick="startFreeTrialOrScroll()">무료 3회 체험 시작하기</button>
             <a href="#pricing" class="btn btn-gold">월 300,000원 구독 플랜</a>
-            <a href="#demo" class="btn btn-outline">플랫폼 데모</a>
+            <a href="#demo" class="btn btn-outline">수창 분석기 · 데모</a>
           </div>
 
           <div class="hero-trust-row">
             <div class="trust-stat">
-              <strong class="display">30 DAYS</strong>
-              <span>1코스 수창(YPP) 완주</span>
+              <strong class="display">하루 1시간</strong>
+              <span>소재 골라 1일 1업로드</span>
             </div>
             <div class="trust-stat">
-              <strong class="display">TOP 1~3</strong>
-              <span>매일 칼카피 소재 큐레이션</span>
+              <strong class="display">수창 분석기</strong>
+              <span>신청 전 거절 위험 사전 점검</span>
             </div>
             <div class="trust-stat">
-              <strong class="display">월 5만 원</strong>
-              <span>제미나이 파티원 가동</span>
+              <strong class="display">통합 내장</strong>
+              <span>유료 AI·편집 따로 결제 0원</span>
             </div>
             <div class="trust-stat">
-              <strong class="display">100종+</strong>
-              <span>공동 SFX·모션·썸네일</span>
+              <strong class="display">월 1만 애드온</strong>
+              <span>자동 업로드 프로그램 지원</span>
             </div>
           </div>
         </div>
@@ -1700,7 +1761,7 @@
           </div>
 
           <div class="console-footer">
-            <span class="console-footer-note">가입 즉시 3회 무료 · 1클릭당 1P 차감</span>
+            <span class="console-footer-note">영상 무게·길이별 차감 (숏폼/분석 1P · 롱폼 풀팩 2P)</span>
             <button type="button" class="btn btn-outline btn-sm" onclick="downloadSampleTxt()">.txt 일괄 다운로드 (-1P)</button>
           </div>
         </aside>
@@ -1729,11 +1790,11 @@
                 </svg>
               </span>
             </div>
-            <h3>자체 소재·프롬프트 레이더 툴</h3>
-            <p>매일 카테고리별 1~3위 100% 원형 칼카피 소재를 자동 큐레이션해 공급합니다.</p>
+            <h3>자체 소재 레이더 &amp; 유튜브 수창 승인 사전 분석기</h3>
+            <p>매일 카테고리별 1~3위 100% 칼카피 소재 공급은 물론, 수창 신청 전 승인 거절 걱정까지 사전 점검합니다.</p>
             <ul class="pillar-bullets">
-              <li><span class="check-dot">✓</span><span>4숫자 커트라인 필터 + 공정이용/역신고 안전도 등급 실시간 표시</span></li>
-              <li><span class="check-dot">✓</span><span>카드마다 1클릭「100% 칼카피 프롬프트 복사」및 .txt 일괄 다운로드</span></li>
+              <li><span class="check-dot">✓</span><span>수창 신청 전 승인 거절 걱정? 링크 넣고 재사용·정책 위험 사전 점검!</span></li>
+              <li><span class="check-dot">✓</span><span>영상 무게·길이별 합리적 포인트 차감 (숏폼/사전분석 1P · 롱폼 풀팩 2P)</span></li>
               <li><span class="check-dot">✓</span><span>유튜브 롱폼·쇼츠·인스타·틱톡·네이버 클립 원소스 멀티유즈 변환</span></li>
             </ul>
           </article>
@@ -1766,12 +1827,12 @@
                 </svg>
               </span>
             </div>
-            <h3>제미나이 파티원 월 5만 원 초저비용 가동</h3>
-            <p>수백만 원 외주나 고가 유료 API를 덕지덕지 붙이지 않아도 가동되는 현실적인 세팅입니다.</p>
+            <h3>유료 툴 따로 결제 0원 · 올인원 내장 + 자동 업로드 애드온</h3>
+            <p>20시간×6개월 동안 갈아 넣은 최적화 시스템을 툴 안에 전부 통합 내장해, 하루 1시간 소재 골라 올리기만 하면 됩니다.</p>
             <ul class="pillar-bullets">
-              <li><span class="check-dot">✓</span><span>「제미나이 파티원 월 5만 원 1계정」중심의 실전 자동화 워크플로우</span></li>
-              <li><span class="check-dot">✓</span><span>대본·프롬프트·다국어·메타데이터 생성을 고정비 5만 원대 구조로 통합</span></li>
-              <li><span class="check-dot">✓</span><span>초보자도 당일 세팅 가능한 단계별 복붙 템플릿 제공</span></li>
+              <li><span class="check-dot">✓</span><span>유료 AI·편집 툴 따로 결제 불필요 + 제미나이 파티원 월 5만 원 초저비용 가동</span></li>
+              <li><span class="check-dot">✓</span><span>자동 업로드 프로그램 (월 1만 원 애드온) 선택 시 예약·다채널 출격 자동화</span></li>
+              <li><span class="check-dot">✓</span><span>초보자도 당일 바로 굴리는 원클릭 워크플로우 제공</span></li>
             </ul>
           </article>
 
@@ -1787,12 +1848,12 @@
                 </svg>
               </span>
             </div>
-            <h3>공동 에셋 100종+ &amp; 2인 1조 + 1:1 피드백</h3>
-            <p>혼자 만들다 멈추는 가장 큰 원인인 에셋 부족과 감 잃음을 팀 시스템으로 해결합니다.</p>
+            <h3>공동 에셋 100종+ &amp; 2인 1조 + 1:1 카카오 채널 코칭</h3>
+            <p>혼자 만들다 멈추는 에셋 부족과 방향 감 상실을 1:1 카카오 채널 코칭과 팀 시스템으로 끝냅니다.</p>
             <ul class="pillar-bullets">
               <li><span class="check-dot">✓</span><span>쇼츠·롱폼 필수 효과음 100종+ · 모션 카드 · 3단 극대비 썸네일 공식 공유</span></li>
-              <li><span class="check-dot">✓</span><span>2인 1조 페이스메이커 편성 + 소그룹 인증 루틴으로 매일 실행력 유지</span></li>
-              <li><span class="check-dot">✓</span><span>1:1 채팅방 영상 피드백으로 0.00초 훅·자막·썸네일 이탈 지점 즉시 교정</span></li>
+              <li><span class="check-dot">✓</span><span>2인 1조 페이스메이커 편성 + 매일 실행 인증 루틴으로 중도 포기 차단</span></li>
+              <li><span class="check-dot">✓</span><span>1:1 카카오 채널 코칭으로 0.00초 훅·썸네일·수창 승인 리스크 즉시 교정</span></li>
             </ul>
           </article>
         </div>
@@ -1881,6 +1942,7 @@
             <button type="button" class="tab-btn" role="tab" aria-selected="false" onclick="selectDemoTab('shorts', this)">쇼츠 / 쇼핑 연동</button>
             <button type="button" class="tab-btn" role="tab" aria-selected="false" onclick="selectDemoTab('insta', this)">인스타 8장 캐러셀</button>
             <button type="button" class="tab-btn" role="tab" aria-selected="false" onclick="selectDemoTab('clip', this)">틱톡 / 네이버 클립</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" onclick="selectDemoTab('ypp_check', this)">유튜브 수창 승인 사전 분석기</button>
           </div>
 
           <div class="demo-grid">
@@ -1895,9 +1957,19 @@
                 <p id="demoDesc"></p>
               </div>
 
+              <div id="yppCheckerBox" class="ypp-checker-box" style="display:none;">
+                <div style="font-size:0.8rem; font-weight:800; color:var(--gold-bright);">
+                  수창 신청 전 승인 거절 걱정? 링크 넣고 사전 점검!
+                </div>
+                <div class="ypp-input-row">
+                  <input id="yppTargetUrl" type="url" value="https://www.youtube.com/@sample-channel" placeholder="유튜브 채널 또는 영상 링크 입력" aria-label="사전 점검할 유튜브 링크" />
+                  <button type="button" class="btn btn-gold btn-sm" onclick="runYppPrecheck()">사전 분석 실행 (-1P)</button>
+                </div>
+              </div>
+
               <div class="prompt-box">
                 <div class="prompt-box-top">
-                  <span>1클릭 100% 칼카피 프롬프트 샘플</span>
+                  <span id="demoPromptHeader">1클릭 100% 칼카피 프롬프트 샘플 (영상 무게·길이별 포인트 차감)</span>
                   <button type="button" class="copy-mini-btn" onclick="copyCurrentDemoPrompt()">프롬프트 복사 (-1P)</button>
                 </div>
                 <pre class="prompt-code" id="demoPromptCode"></pre>
@@ -1907,8 +1979,8 @@
               <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
                 <span style="font-size:0.84rem; color:var(--text-2);" id="demoDeliverable"></span>
                 <div style="display:flex; gap:8px; flex-wrap:wrap;">
-                  <button type="button" class="btn btn-primary btn-sm" onclick="generateDemoPack()">원클릭 팩 생성 (-1P)</button>
-                  <button type="button" class="btn btn-outline btn-sm" onclick="openConsultModal('툴 시연 &amp; 맞춤 상담')">맞춤 상담</button>
+                  <button type="button" id="demoGenBtn" class="btn btn-primary btn-sm" onclick="generateDemoPack()">원클릭 팩 생성 (-1P)</button>
+                  <button type="button" class="btn btn-outline btn-sm" onclick="openConsultModal('1:1 카카오 채널 코칭 상담')">1:1 카카오 코칭</button>
                 </div>
               </div>
             </div>
@@ -1964,18 +2036,18 @@
               </p>
 
               <ul class="pricing-list">
-                <li><span class="check-dot">✓</span><span>자체 소재 레이더 툴 무제한 이용</span></li>
-                <li><span class="check-dot">✓</span><span>1클릭 칼카피 프롬프트 &amp; .txt 다운로드</span></li>
+                <li><span class="check-dot">✓</span><span>자체 소재 레이더 &amp; 수창 사전 분석기</span></li>
+                <li><span class="check-dot">✓</span><span>유료 AI·편집 통합 내장 (추가 결제 0원)</span></li>
+                <li><span class="check-dot">✓</span><span>영상 무게·길이별 합리적 포인트 차감</span></li>
                 <li><span class="check-dot">✓</span><span>1코스(30일 수창) + 2코스(다채널 확장)</span></li>
-                <li><span class="check-dot">✓</span><span>제미나이 파티원 월 5만 원 가동 세팅</span></li>
                 <li><span class="check-dot">✓</span><span>효과음 100종+ · 모션 · 썸네일 에셋 창고</span></li>
-                <li><span class="check-dot">✓</span><span>2인 1조 배정 + 1:1 채팅방 영상 피드백</span></li>
+                <li><span class="check-dot">✓</span><span>2인 1조 + 1:1 카카오 채널 코칭</span></li>
               </ul>
             </div>
 
             <div class="pricing-cta-group">
               <button type="button" class="btn btn-gold" style="flex:1;" onclick="openConsultModal('크몽 월 30만 원 올인원 구독 신청')">크몽으로 신청하기</button>
-              <button type="button" class="btn btn-primary" style="flex:1;" onclick="openConsultModal('월 30만 원 구독 1:1 상담')">1:1 맞춤 상담</button>
+              <button type="button" class="btn btn-primary" style="flex:1;" onclick="openConsultModal('1:1 카카오 채널 코칭 상담')">1:1 카카오 코칭</button>
             </div>
           </article>
 
@@ -1983,7 +2055,7 @@
           <article class="tier-side-card custom-tier">
             <div>
               <span class="pricing-badge" style="background:var(--emerald-dim); border-color:rgba(0,255,136,0.4); color:var(--emerald);">PRO · 커스텀 사업화 &amp; 1:1 코칭</span>
-              <h3 style="font-size: 1.24rem; font-weight: 800;">커스텀 사업화 + 1:1 전담 코칭</h3>
+              <h3 style="font-size: 1.24rem; font-weight: 800;">커스텀 사업화 + 1:1 카카오 코칭</h3>
               <div class="price-row">
                 <span class="price-amount display" style="font-size: 1.95rem; color: var(--gold-bright);">월 30만 + @</span>
                 <span class="price-unit">/ 범위별 맞춤 협의</span>
@@ -1993,22 +2065,30 @@
               </p>
               <ul class="tier-list">
                 <li><span class="check-dot">✓</span><span>브랜드·업종 맞춤 자동화 툴 및 웹앱 퍼널 구축</span></li>
-                <li><span class="check-dot">✓</span><span>1:1 전담 집중 코칭 &amp; 수익화 구조 직접 설계</span></li>
-                <li><span class="check-dot">✓</span><span>인스타·유튜브·크몽·클립 동시 세일즈 파이프라인</span></li>
+                <li><span class="check-dot">✓</span><span>1:1 카카오 채널 전담 코칭 &amp; 수익화 설계</span></li>
+                <li><span class="check-dot">✓</span><span>자동 업로드·멀티채널 파이프라인 통합 구축</span></li>
               </ul>
             </div>
-            <button type="button" class="btn btn-outline" style="width:100%; border-color:rgba(0,255,136,0.45); color:var(--emerald);" onclick="openConsultModal('커스텀 사업화 &amp; 1:1 코칭 (+@) 상담')">커스텀 사업화 상담 신청</button>
+            <button type="button" class="btn btn-outline" style="width:100%; border-color:rgba(0,255,136,0.45); color:var(--emerald);" onclick="openConsultModal('커스텀 사업화 &amp; 1:1 카카오 코칭 (+@) 상담')">커스텀 사업화 상담 신청</button>
           </article>
+        </div>
+
+        <div class="addon-banner">
+          <div>
+            <strong style="color:var(--emerald);">[선택 애드온] 자동 업로드 프로그램 · 월 10,000원</strong>
+            <span style="color:var(--text-2); margin-left:8px;">완성된 영상을 골든타임 시간차 예약으로 자동 출격시켜 하루 1시간 루틴을 더욱 단축합니다.</span>
+          </div>
+          <button type="button" class="btn btn-outline btn-sm" onclick="openConsultModal('자동 업로드 프로그램 (월 1만 원 애드온) 문의')">월 1만 원 애드온 추가 문의</button>
         </div>
 
         <aside class="cost-strip" aria-label="실제 운영 비용 구조 비교">
           <div class="compare-row">
-            <div class="compare-label">일반 고가 강의 + 외주 편집 + 유료 툴 난립</div>
-            <div class="compare-val" style="color:var(--text-2);">월 150만 ~ 300만 원+ (감으로 시행착오)</div>
+            <div class="compare-label">고액 강의 300만 + AI 구독료 200만 (시행착오)</div>
+            <div class="compare-val" style="color:var(--text-2);">총 500만 원+ 지출 (직장인 하루 1시간 불가능)</div>
           </div>
           <div class="compare-row highlight">
-            <div class="compare-label">TubeAuto Pro 올인원 구독 + AI 세팅</div>
-            <div class="compare-val">월 30만 원 구독 + 제미나이 파티원 월 5만 원</div>
+            <div class="compare-label">TubeAuto Pro 올인원 통합 툴 + 카카오 코칭</div>
+            <div class="compare-val">월 30만 원 구독 (+ 자동 업로드 월 1만 애드온)</div>
           </div>
           <div class="compare-row">
             <div class="compare-label">체험부터 스케일업까지 원스톱 퍼널</div>
@@ -2100,7 +2180,7 @@
           </div>
           <div style="display:flex; gap:12px; flex-wrap:wrap;">
             <button type="button" class="btn btn-gold" onclick="openConsultModal('크몽 월 30만 원 구독 신청')">크몽으로 바로 신청</button>
-            <button type="button" class="btn btn-primary" onclick="openConsultModal('1:1 상담 신청')">1:1 채팅 상담하기</button>
+            <button type="button" class="btn btn-primary" onclick="openConsultModal('1:1 카카오 채널 코칭 상담')">1:1 카카오 채널 상담</button>
           </div>
         </div>
       </div>
@@ -2187,10 +2267,10 @@
         </div>
         <div class="paywall-option">
           <div>
-            <strong style="display:block; font-size:0.96rem; color:var(--emerald);">3. 커스텀 사업화 &amp; 1:1 코칭 (+@)</strong>
-            <span style="font-size:0.8rem; color:var(--text-2);">전용 자동화 툴·세일즈 퍼널 구축 + 1:1 전담 코칭</span>
+            <strong style="display:block; font-size:0.96rem; color:var(--emerald);">3. 커스텀 사업화 &amp; 1:1 카카오 코칭 (+@)</strong>
+            <span style="font-size:0.8rem; color:var(--text-2);">전용 툴·퍼널 구축 + 자동 업로드 애드온(월 1만) + 1:1 카카오 코칭</span>
           </div>
-          <button type="button" class="btn btn-primary btn-sm" onclick="closePaywallModal(); openConsultModal('커스텀 사업화 &amp; 1:1 코칭 (+@) 상담')">맞춤 상담</button>
+          <button type="button" class="btn btn-primary btn-sm" onclick="closePaywallModal(); openConsultModal('커스텀 사업화 &amp; 1:1 카카오 코칭 (+@) 상담')">맞춤 상담</button>
         </div>
       </div>
       <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.78rem; color:var(--text-3); flex-wrap:wrap; gap:8px;">
@@ -2356,6 +2436,32 @@
           <div style="display:flex; justify-content:space-between; font-size:0.78rem; color:var(--emerald);">
             <span>✓ 62.00초+ 정밀 컷팅</span>
             <span>✓ 브랜드커넥트 연동 완료</span>
+          </div>
+        `
+      },
+      ypp_check: {
+        title: "유튜브 수창 승인 사전 분석기 (거절 리스크 0% 사전 진단)",
+        desc: "수창 신청 전 승인 거절 걱정? 채널이나 영상 링크만 넣으면 재사용 콘텐츠 위험, 저작권 클린도, 초반 훅·자막 이탈 요소를 사전에 진단합니다.",
+        tags: ["링크 1줄 사전 진단", "재사용 리스크 탐지", "정책 무결성 점검", "1:1 카카오 교정 연계"],
+        deliverable: "산출물: 수창 승인 적합성 점수 + 거절 위험 요소 교정 체크리스트",
+        prompt: `[유튜브 수창 승인 사전 분석기 진단 리포트]
+1. 재사용·반복 콘텐츠 위험도: 낮음 (구어체 변주 및 자체 3단 썸네일 통과)
+2. 음원/소스 안전도: 저작권 클린 (공정이용·자체 모션 비율 기준 충족)
+3. 수창 신청 전 권고사항: 초반 0~15초 훅 유지 + 1일 1편 규칙 준수 후 신청 권장`,
+        stageHtml: `
+          <div class="mockup-header">
+            <span class="mockup-chip">YPP PRE-CHECK ANALYZER</span>
+            <span class="mono" style="color:var(--emerald);">PASS SCORE 94/100</span>
+          </div>
+          <div class="mockup-body">
+            <div class="mockup-thumb-preview" style="border-color: rgba(0,255,136,0.45);">
+              <div class="line1">수창 신청 전 링크 1줄 점검</div>
+              <div class="line2">재사용·저작권 거절 리스크 사전 차단</div>
+            </div>
+          </div>
+          <div style="display:flex; justify-content:space-between; font-size:0.78rem; color:var(--gold-bright);">
+            <span>✓ 재사용 콘텐츠 리스크 0%</span>
+            <span>✓ 신청 전 1:1 카카오 코칭 교정</span>
           </div>
         `
       }
@@ -2592,8 +2698,32 @@
       document.getElementById("demoTags").innerHTML = data.tags
         .map(t => `<span class="spec-tag">${t}</span>`)
         .join("");
+      const yppBox = document.getElementById("yppCheckerBox");
+      if (yppBox) yppBox.style.display = key === "ypp_check" ? "block" : "none";
+      const genBtn = document.getElementById("demoGenBtn");
+      if (genBtn) {
+        genBtn.textContent = key === "ypp_check" ? "링크 사전 분석 (-1P)" : "원클릭 팩 생성 (-1P)";
+      }
       const genBox = document.getElementById("demoGeneratedOutput");
       if (genBox) genBox.classList.remove("show");
+    }
+
+    function runYppPrecheck() {
+      const urlVal = (document.getElementById("yppTargetUrl").value || "").trim() || "https://www.youtube.com/@sample-channel";
+      consumePoint("유튜브 수창 승인 사전 분석", (rem) => {
+        const genBox = document.getElementById("demoGeneratedOutput");
+        genBox.textContent = "";
+        const strongEl = document.createElement("strong");
+        strongEl.textContent = `✓ [사전 분석 완료 · 잔여 ${rem}/3] `;
+        const codeEl = document.createElement("code");
+        codeEl.textContent = urlVal;
+        const tailText = document.createTextNode(" 대상 재사용/저작권 리스크 점검 완료 — 종합 94/100점 (수창 신청 적합). 상세 교정 항목은 1:1 카카오 채널 코칭으로 즉시 보완 가능합니다.");
+        genBox.appendChild(strongEl);
+        genBox.appendChild(codeEl);
+        genBox.appendChild(tailText);
+        genBox.classList.add("show");
+        showToast(`✓ 수창 승인 사전 분석 완료! (잔여 포인트: ${rem}/3)`);
+      });
     }
 
     function showToast(msg) {
