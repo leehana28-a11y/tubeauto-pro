@@ -971,18 +971,164 @@
     /* Pricing */
     .pricing-grid {
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 24px;
+      grid-template-columns: 0.88fr 1.24fr 0.88fr;
+      gap: 20px;
       align-items: stretch;
     }
 
     .pricing-card {
       background: linear-gradient(155deg, rgba(18, 25, 37, 0.96), rgba(8, 12, 18, 0.98));
-      border: 1.5px solid rgba(229, 193, 123, 0.5);
+      border: 1.5px solid rgba(229, 193, 123, 0.55);
       border-radius: 24px;
-      padding: 32px;
+      padding: 28px;
       box-shadow: 0 28px 64px rgba(0, 0, 0, 0.58), 0 0 42px rgba(229, 193, 123, 0.08);
       position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .tier-side-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: 22px;
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .tier-side-card.custom-tier {
+      border-color: rgba(0, 255, 136, 0.34);
+      background: linear-gradient(160deg, rgba(0, 255, 136, 0.06), rgba(10, 14, 20, 0.95));
+    }
+
+    .tier-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin: 16px 0 22px;
+    }
+
+    .tier-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 0.88rem;
+      color: var(--text-1);
+      word-break: keep-all;
+    }
+
+    .cost-strip {
+      margin-top: 22px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px 24px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    /* Header Auth & Point Pill */
+    .points-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 13px;
+      border-radius: 10px;
+      background: rgba(0, 255, 136, 0.13);
+      border: 1px solid rgba(0, 255, 136, 0.48);
+      color: var(--emerald);
+      font-size: 0.82rem;
+      font-weight: 800;
+      white-space: nowrap;
+      transition: transform 0.15s ease, border-color 0.2s ease;
+    }
+
+    .points-pill:hover {
+      transform: translateY(-1px);
+    }
+
+    .points-pill.low {
+      background: rgba(229, 193, 123, 0.14);
+      border-color: rgba(229, 193, 123, 0.55);
+      color: var(--gold-bright);
+    }
+
+    .points-pill.empty {
+      background: rgba(255, 93, 115, 0.14);
+      border-color: rgba(255, 93, 115, 0.55);
+      color: #FF8A9A;
+    }
+
+    .auth-btn-short {
+      display: none;
+    }
+
+    .auth-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      background: #06090E;
+      padding: 5px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      margin-bottom: 16px;
+    }
+
+    .auth-tab-btn {
+      padding: 9px 10px;
+      border-radius: 8px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--text-2);
+    }
+
+    .auth-tab-btn.active {
+      background: rgba(0, 255, 136, 0.15);
+      color: var(--emerald);
+      border: 1px solid rgba(0, 255, 136, 0.35);
+    }
+
+    .paywall-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin: 14px 0 16px;
+    }
+
+    .paywall-option {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-strong);
+      border-radius: 14px;
+      padding: 13px 15px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .paywall-option.best {
+      border-color: rgba(229, 193, 123, 0.55);
+      background: linear-gradient(135deg, rgba(229, 193, 123, 0.11), rgba(0, 255, 136, 0.06));
+    }
+
+    .generated-preview {
+      margin-top: 10px;
+      background: rgba(0, 255, 136, 0.06);
+      border: 1px solid rgba(0, 255, 136, 0.35);
+      border-radius: 10px;
+      padding: 12px;
+      font-size: 0.82rem;
+      color: #D6FCEB;
+      display: none;
+    }
+
+    .generated-preview.show {
+      display: block;
     }
 
     .pricing-badge {
@@ -1309,7 +1455,8 @@
       .hero-grid,
       .roadmap-wrap,
       .demo-grid,
-      .pricing-grid {
+      .pricing-grid,
+      .cost-strip {
         grid-template-columns: 1fr;
       }
       .pillars-grid {
@@ -1326,19 +1473,30 @@
         gap: 8px;
       }
       .brand {
-        font-size: 0.94rem;
+        font-size: 0.92rem;
         gap: 7px;
       }
       .brand-icon {
-        width: 30px;
-        height: 30px;
+        width: 28px;
+        height: 28px;
       }
       .brand-pill {
         display: none;
       }
       .nav-links,
-      .header-actions .btn-outline {
+      .header-actions .btn-outline,
+      #userLogoutBtn {
+        display: none !important;
+      }
+      .auth-btn-full {
         display: none;
+      }
+      .auth-btn-short {
+        display: inline;
+      }
+      .points-pill {
+        padding: 7px 10px;
+        font-size: 0.75rem;
       }
       .mobile-toggle {
         display: inline-flex;
@@ -1363,13 +1521,18 @@
       }
       .demo-shell,
       .pricing-card,
-      .cost-compare-card,
+      .tier-side-card,
+      .cost-strip,
       .cta-band {
         padding: 20px;
       }
       .header-actions .btn-primary {
-        padding: 8px 12px;
-        font-size: 0.78rem;
+        padding: 8px 11px;
+        font-size: 0.76rem;
+      }
+      .paywall-option {
+        flex-direction: column;
+        align-items: flex-start;
       }
     }
   </style>
@@ -1402,7 +1565,15 @@
 
       <div class="header-actions">
         <button type="button" class="btn btn-outline btn-sm" onclick="openConsultModal('1:1 상담 신청')">1:1 상담</button>
-        <a href="#pricing" class="btn btn-primary btn-sm">구독 시작하기</a>
+        <button type="button" id="authHeaderBtn" class="btn btn-primary btn-sm" onclick="openAuthModal('signup')">
+          <span class="auth-btn-full">로그인 / 회원가입 (무료 3회 체험)</span>
+          <span class="auth-btn-short">무료 3회 로그인</span>
+        </button>
+        <button type="button" id="pointsPill" class="points-pill mono" style="display:none;" onclick="openAccountOrPaywall()" title="잔여 무료 이용권 확인">
+          <span class="pulse-dot" style="width:7px;height:7px;"></span>
+          <span id="pointsPillText">잔여 포인트: 3/3</span>
+        </button>
+        <button type="button" id="userLogoutBtn" class="btn btn-outline btn-sm" style="display:none;" onclick="logoutUser()">로그아웃</button>
         <button type="button" class="mobile-toggle" aria-label="모바일 메뉴 열기" onclick="toggleMobileMenu()">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
             <line x1="4" y1="7" x2="20" y2="7"></line>
@@ -1417,8 +1588,10 @@
       <a href="#features" onclick="toggleMobileMenu()">4대 핵심 가치</a>
       <a href="#roadmap" onclick="toggleMobileMenu()">1·2코스 로드맵</a>
       <a href="#demo" onclick="toggleMobileMenu()">플랫폼 데모</a>
-      <a href="#pricing" onclick="toggleMobileMenu()">월 30만 구독</a>
+      <a href="#pricing" onclick="toggleMobileMenu()">요금제 &amp; 구독</a>
       <a href="#faq" onclick="toggleMobileMenu()">FAQ</a>
+      <button type="button" id="mobileAuthBtn" class="btn btn-primary btn-sm" onclick="toggleMobileMenu(); openAuthModal('signup')">로그인 / 회원가입 (무료 3회)</button>
+      <button type="button" id="mobileLogoutBtn" class="btn btn-outline btn-sm" style="display:none;" onclick="toggleMobileMenu(); logoutUser()">로그아웃 (<span id="mobileUserNick"></span>)</button>
       <button type="button" class="btn btn-outline btn-sm" onclick="toggleMobileMenu(); openConsultModal('1:1 상담 신청')">1:1 상담 신청</button>
     </div>
   </header>
@@ -1444,8 +1617,9 @@
           </p>
 
           <div class="hero-cta-row">
-            <a href="#pricing" class="btn btn-primary">월 300,000원 구독 신청</a>
-            <a href="#demo" class="btn btn-outline">플랫폼별 작동 데모 보기</a>
+            <button type="button" class="btn btn-primary" onclick="startFreeTrialOrScroll()">무료 3회 체험 시작하기</button>
+            <a href="#pricing" class="btn btn-gold">월 300,000원 구독 플랜</a>
+            <a href="#demo" class="btn btn-outline">플랫폼 데모</a>
           </div>
 
           <div class="hero-trust-row">
@@ -1490,7 +1664,7 @@
                   <span>VPH 8,540</span>
                   <span>배수 34.1x</span>
                 </div>
-                <button type="button" class="copy-mini-btn" onclick="copySamplePrompt('geo')">1클릭 프롬프트 복사</button>
+                <button type="button" class="copy-mini-btn" onclick="copySamplePrompt('geo')">1클릭 복사 (-1P)</button>
               </div>
             </article>
 
@@ -1505,7 +1679,7 @@
                   <span>VPH 12,300</span>
                   <span>리텐션 94%</span>
                 </div>
-                <button type="button" class="copy-mini-btn" onclick="copySamplePrompt('shorts')">1클릭 프롬프트 복사</button>
+                <button type="button" class="copy-mini-btn" onclick="copySamplePrompt('shorts')">1클릭 복사 (-1P)</button>
               </div>
             </article>
 
@@ -1520,14 +1694,14 @@
                   <span>저장률 11.8%</span>
                   <span>멀티유즈 OK</span>
                 </div>
-                <button type="button" class="copy-mini-btn" onclick="copySamplePrompt('insta')">1클릭 프롬프트 복사</button>
+                <button type="button" class="copy-mini-btn" onclick="copySamplePrompt('insta')">1클릭 복사 (-1P)</button>
               </div>
             </article>
           </div>
 
           <div class="console-footer">
-            <span class="console-footer-note">유튜브 · 쇼츠 · 인스타 · 틱톡 · 클립 일괄 대응</span>
-            <button type="button" class="btn btn-outline btn-sm" onclick="downloadSampleTxt()">.txt 일괄 다운로드 체험</button>
+            <span class="console-footer-note">가입 즉시 3회 무료 · 1클릭당 1P 차감</span>
+            <button type="button" class="btn btn-outline btn-sm" onclick="downloadSampleTxt()">.txt 일괄 다운로드 (-1P)</button>
           </div>
         </aside>
       </div>
@@ -1724,14 +1898,18 @@
               <div class="prompt-box">
                 <div class="prompt-box-top">
                   <span>1클릭 100% 칼카피 프롬프트 샘플</span>
-                  <button type="button" class="copy-mini-btn" onclick="copyCurrentDemoPrompt()">프롬프트 복사</button>
+                  <button type="button" class="copy-mini-btn" onclick="copyCurrentDemoPrompt()">프롬프트 복사 (-1P)</button>
                 </div>
                 <pre class="prompt-code" id="demoPromptCode"></pre>
+                <div id="demoGeneratedOutput" class="generated-preview"></div>
               </div>
 
               <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
                 <span style="font-size:0.84rem; color:var(--text-2);" id="demoDeliverable"></span>
-                <button type="button" class="btn btn-outline btn-sm" onclick="openConsultModal('툴 시연 &amp; 맞춤 상담')">실제 툴 화면 상담받기</button>
+                <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                  <button type="button" class="btn btn-primary btn-sm" onclick="generateDemoPack()">원클릭 팩 생성 (-1P)</button>
+                  <button type="button" class="btn btn-outline btn-sm" onclick="openConsultModal('툴 시연 &amp; 맞춤 상담')">맞춤 상담</button>
+                </div>
               </div>
             </div>
           </div>
@@ -1751,61 +1929,92 @@
         </div>
 
         <div class="pricing-grid">
-          <div class="pricing-card">
-            <span class="pricing-badge">ALL-IN-ONE CREATOR SUBSCRIPTION</span>
-            <h3 style="font-size: 1.45rem; font-weight: 800;">30일 수창 완성 · 100% 칼카피 툴 올인원 구독</h3>
-            <div class="price-row">
-              <span class="price-amount display">월 300,000원</span>
-              <span class="price-unit">/ 월 구독 · 약정 없음</span>
+          <!-- Tier 1: Kmong 5,000 KRW Trial Pass -->
+          <article class="tier-side-card">
+            <div>
+              <span class="pricing-badge" style="background:rgba(255,255,255,0.06); border-color:var(--border-strong); color:var(--text-1);">START · 크몽 체험권</span>
+              <h3 style="font-size: 1.24rem; font-weight: 800;">5,000원 칼카피 체험팩</h3>
+              <div class="price-row">
+                <span class="price-amount display" style="font-size: 2rem; color: var(--text-1);">5,000원</span>
+                <span class="price-unit">/ 1회 체험</span>
+              </div>
+              <p style="font-size: 0.88rem; color: var(--text-2);">
+                무료 3회 체험 후, 실제 작동과 소재 퀄리티를 가볍게 추가 검증해 보고 싶은 분들을 위한 입문 체험권입니다.
+              </p>
+              <ul class="tier-list">
+                <li><span class="check-dot">✓</span><span>추가 1~3위 100% 칼카피 프롬프트 팩 제공</span></li>
+                <li><span class="check-dot">✓</span><span>내 채널 방향 및 카테고리 적합성 1회 점검</span></li>
+                <li><span class="check-dot">✓</span><span>월 30만 원 올인원 구독 전환 시 즉시 연동</span></li>
+              </ul>
             </div>
-            <p style="font-size: 0.92rem; color: var(--text-2);">
-              매일 업데이트되는 1~3위 칼카피 소재 레이더부터 공동 에셋 100종+, 2인 1조 &amp; 1:1 영상 피드백까지 모두 포함됩니다.
-            </p>
+            <button type="button" class="btn btn-outline" style="width:100%;" onclick="openConsultModal('크몽 5,000원 체험권 신청')">크몽 5,000원 체험권 신청</button>
+          </article>
 
-            <ul class="pricing-list">
-              <li><span class="check-dot">✓</span><span>자체 소재 레이더 툴 무제한 이용</span></li>
-              <li><span class="check-dot">✓</span><span>1클릭 칼카피 프롬프트 &amp; .txt 다운로드</span></li>
-              <li><span class="check-dot">✓</span><span>1코스(30일 수창) + 2코스(다채널 확장)</span></li>
-              <li><span class="check-dot">✓</span><span>제미나이 파티원 월 5만 원 가동 세팅</span></li>
-              <li><span class="check-dot">✓</span><span>효과음 100종+ · 모션 · 썸네일 에셋 창고</span></li>
-              <li><span class="check-dot">✓</span><span>2인 1조 배정 + 1:1 채팅방 영상 피드백</span></li>
-            </ul>
+          <!-- Tier 2: Flagship 300,000 KRW/month Subscription -->
+          <article class="pricing-card">
+            <div>
+              <span class="pricing-badge">BEST · ALL-IN-ONE SUBSCRIPTION</span>
+              <h3 style="font-size: 1.38rem; font-weight: 800;">30일 수창 완성 · 100% 칼카피 툴 구독</h3>
+              <div class="price-row">
+                <span class="price-amount display">월 300,000원</span>
+                <span class="price-unit">/ 월 구독 · 약정 없음</span>
+              </div>
+              <p style="font-size: 0.9rem; color: var(--text-2);">
+                매일 업데이트되는 1~3위 칼카피 레이더부터 공동 에셋 100종+, 2인 1조 &amp; 1:1 영상 피드백까지 전부 포함됩니다.
+              </p>
+
+              <ul class="pricing-list">
+                <li><span class="check-dot">✓</span><span>자체 소재 레이더 툴 무제한 이용</span></li>
+                <li><span class="check-dot">✓</span><span>1클릭 칼카피 프롬프트 &amp; .txt 다운로드</span></li>
+                <li><span class="check-dot">✓</span><span>1코스(30일 수창) + 2코스(다채널 확장)</span></li>
+                <li><span class="check-dot">✓</span><span>제미나이 파티원 월 5만 원 가동 세팅</span></li>
+                <li><span class="check-dot">✓</span><span>효과음 100종+ · 모션 · 썸네일 에셋 창고</span></li>
+                <li><span class="check-dot">✓</span><span>2인 1조 배정 + 1:1 채팅방 영상 피드백</span></li>
+              </ul>
+            </div>
 
             <div class="pricing-cta-group">
-              <button type="button" class="btn btn-gold" onclick="openConsultModal('크몽 월 30만 원 구독 신청')">크몽 공식 상품으로 신청하기</button>
-              <button type="button" class="btn btn-primary" onclick="openConsultModal('1:1 상담 &amp; 체험 문의')">1:1 맞춤 상담 신청</button>
+              <button type="button" class="btn btn-gold" style="flex:1;" onclick="openConsultModal('크몽 월 30만 원 올인원 구독 신청')">크몽으로 신청하기</button>
+              <button type="button" class="btn btn-primary" style="flex:1;" onclick="openConsultModal('월 30만 원 구독 1:1 상담')">1:1 맞춤 상담</button>
             </div>
-          </div>
+          </article>
 
-          <aside class="cost-compare-card" aria-label="비용 구조 비교">
+          <!-- Tier 3: Custom Commercialization & 1:1 Coaching (+@) -->
+          <article class="tier-side-card custom-tier">
             <div>
-              <span class="section-kicker mono" style="margin-bottom:6px;">COST TRANSPARENCY</span>
-              <h3 style="font-size: 1.22rem; font-weight: 800; margin-bottom: 8px;">실제 운영 비용 구조</h3>
-              <p style="font-size: 0.9rem; color: var(--text-2);">
-                구독료 외에 매달 수십만 원짜리 유료 툴을 추가로 결제하게 만들지 않습니다.
+              <span class="pricing-badge" style="background:var(--emerald-dim); border-color:rgba(0,255,136,0.4); color:var(--emerald);">PRO · 커스텀 사업화 &amp; 1:1 코칭</span>
+              <h3 style="font-size: 1.24rem; font-weight: 800;">커스텀 사업화 + 1:1 전담 코칭</h3>
+              <div class="price-row">
+                <span class="price-amount display" style="font-size: 1.95rem; color: var(--gold-bright);">월 30만 + @</span>
+                <span class="price-unit">/ 범위별 맞춤 협의</span>
+              </div>
+              <p style="font-size: 0.88rem; color: var(--text-2);">
+                단순 채널 운영을 넘어, 본인만의 자동화 툴·세일즈 퍼널·다계정 수익화 사업으로 빠르게 스케일업하고 싶은 대표님·팀 전용입니다.
               </p>
+              <ul class="tier-list">
+                <li><span class="check-dot">✓</span><span>브랜드·업종 맞춤 자동화 툴 및 웹앱 퍼널 구축</span></li>
+                <li><span class="check-dot">✓</span><span>1:1 전담 집중 코칭 &amp; 수익화 구조 직접 설계</span></li>
+                <li><span class="check-dot">✓</span><span>인스타·유튜브·크몽·클립 동시 세일즈 파이프라인</span></li>
+              </ul>
             </div>
-
-            <div style="display:flex; flex-direction:column; gap:11px;">
-              <div class="compare-row">
-                <div class="compare-label">일반 고가 강의 + 외주 편집 + 유료 툴 난립</div>
-                <div class="compare-val" style="color:var(--text-2);">월 150만 ~ 300만 원+ (감으로 시행착오)</div>
-              </div>
-              <div class="compare-row highlight">
-                <div class="compare-label">TubeAuto Pro 올인원 구독 + AI 세팅</div>
-                <div class="compare-val">월 30만 원 구독 + 제미나이 파티원 월 5만 원</div>
-              </div>
-              <div class="compare-row">
-                <div class="compare-label">예상 손익분기 및 확장 목표</div>
-                <div class="compare-val" style="color:var(--gold-bright);">30일 수창(YPP) → 쇼핑·다국어·클립 수익 확장</div>
-              </div>
-            </div>
-
-            <div style="font-size: 0.82rem; color: var(--text-3); line-height: 1.6;">
-              * 초기 합류 시 현재 가동 중인 추천 카테고리 1~3위 프롬프트 &amp; 효과음 100종 에셋 팩이 즉시 열립니다.
-            </div>
-          </aside>
+            <button type="button" class="btn btn-outline" style="width:100%; border-color:rgba(0,255,136,0.45); color:var(--emerald);" onclick="openConsultModal('커스텀 사업화 &amp; 1:1 코칭 (+@) 상담')">커스텀 사업화 상담 신청</button>
+          </article>
         </div>
+
+        <aside class="cost-strip" aria-label="실제 운영 비용 구조 비교">
+          <div class="compare-row">
+            <div class="compare-label">일반 고가 강의 + 외주 편집 + 유료 툴 난립</div>
+            <div class="compare-val" style="color:var(--text-2);">월 150만 ~ 300만 원+ (감으로 시행착오)</div>
+          </div>
+          <div class="compare-row highlight">
+            <div class="compare-label">TubeAuto Pro 올인원 구독 + AI 세팅</div>
+            <div class="compare-val">월 30만 원 구독 + 제미나이 파티원 월 5만 원</div>
+          </div>
+          <div class="compare-row">
+            <div class="compare-label">체험부터 스케일업까지 원스톱 퍼널</div>
+            <div class="compare-val" style="color:var(--gold-bright);">무료 3회 → 5,000원 체험 → 월 30만 → 커스텀 +@</div>
+          </div>
+        </aside>
       </div>
     </section>
 
@@ -1913,6 +2122,83 @@
       </div>
     </div>
   </footer>
+
+  <!-- Auth Modal (Login / Signup with 3 Free Trial Points) -->
+  <div id="authModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="authModalHeading">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="authModalHeading">회원가입 · 무료 3회 이용권 받기</h3>
+        <button type="button" class="modal-close" aria-label="닫기" onclick="closeAuthModal()">✕</button>
+      </div>
+      <div class="auth-tabs">
+        <button type="button" id="authTabSignup" class="auth-tab-btn active" onclick="switchAuthTab('signup')">회원가입 (3P 무료)</button>
+        <button type="button" id="authTabLogin" class="auth-tab-btn" onclick="switchAuthTab('login')">기존 회원 로그인</button>
+      </div>
+      <p id="authBannerMsg" style="font-size:0.86rem; color:var(--emerald); margin-bottom:14px; word-break:keep-all;">
+        가입 즉시 100% 칼카피 프롬프트·팩 생성 <strong>무료 3회 이용권(3/3)</strong>이 지급됩니다.
+      </p>
+      <form id="authForm" onsubmit="handleAuthSubmit(event)">
+        <div class="form-group" id="authNickGroup">
+          <label for="authNickname">닉네임 / 채널명</label>
+          <input id="authNickname" type="text" class="form-control" placeholder="예: 크리에이터A" />
+        </div>
+        <div class="form-group">
+          <label for="authEmail">이메일 또는 아이디</label>
+          <input id="authEmail" type="text" class="form-control" required placeholder="name@example.com" />
+        </div>
+        <div class="form-group">
+          <label for="authPassword">비밀번호</label>
+          <input id="authPassword" type="password" class="form-control" required placeholder="4자 이상 입력" />
+        </div>
+        <button type="submit" id="authSubmitBtn" class="btn btn-primary" style="width:100%; margin-bottom:10px;">
+          가입하고 무료 3회 이용권 받기
+        </button>
+      </form>
+      <button type="button" class="btn btn-outline btn-sm" style="width:100%; border-color:rgba(229,193,123,0.45); color:var(--gold-bright);" onclick="quickDemoSignup()">
+        1초 간편 체험 로그인 (입력 없이 바로 3/3 포인트 받기)
+      </button>
+    </div>
+  </div>
+
+  <!-- Paywall / Account Upgrade Modal (Triggered at 0 Points or Pill Click) -->
+  <div id="paywallModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="paywallHeading">
+    <div class="modal-box" style="max-width:540px;">
+      <div class="modal-head">
+        <h3 id="paywallHeading">무료 이용권 안내 · 업그레이드</h3>
+        <button type="button" class="modal-close" aria-label="닫기" onclick="closePaywallModal()">✕</button>
+      </div>
+      <p id="paywallSubMsg" style="font-size:0.9rem; color:var(--text-2); word-break:keep-all;">
+        무료 체험 3회를 모두 사용하셨습니다. 아래 단계 중 원하시는 플랜으로 바로 이어가세요!
+      </p>
+      <div class="paywall-grid">
+        <div class="paywall-option">
+          <div>
+            <strong style="display:block; font-size:0.96rem;">1. 크몽 5,000원 체험권</strong>
+            <span style="font-size:0.8rem; color:var(--text-2);">추가 칼카피 팩 체험 + 내 채널 방향 1회 점검</span>
+          </div>
+          <button type="button" class="btn btn-outline btn-sm" onclick="closePaywallModal(); openConsultModal('크몽 5,000원 체험권 신청')">5,000원 체험</button>
+        </div>
+        <div class="paywall-option best">
+          <div>
+            <strong style="display:block; font-size:0.98rem; color:var(--gold-bright);">2. 월 300,000원 올인원 구독 (BEST)</strong>
+            <span style="font-size:0.8rem; color:var(--text-2);">레이더 무제한 + 에셋 100종+ + 2인 1조 &amp; 1:1 피드백</span>
+          </div>
+          <button type="button" class="btn btn-gold btn-sm" onclick="closePaywallModal(); openConsultModal('크몽 월 30만 원 올인원 구독 신청')">구독 신청</button>
+        </div>
+        <div class="paywall-option">
+          <div>
+            <strong style="display:block; font-size:0.96rem; color:var(--emerald);">3. 커스텀 사업화 &amp; 1:1 코칭 (+@)</strong>
+            <span style="font-size:0.8rem; color:var(--text-2);">전용 자동화 툴·세일즈 퍼널 구축 + 1:1 전담 코칭</span>
+          </div>
+          <button type="button" class="btn btn-primary btn-sm" onclick="closePaywallModal(); openConsultModal('커스텀 사업화 &amp; 1:1 코칭 (+@) 상담')">맞춤 상담</button>
+        </div>
+      </div>
+      <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.78rem; color:var(--text-3); flex-wrap:wrap; gap:8px;">
+        <span id="paywallUserInfo"></span>
+        <button type="button" style="color:var(--text-2); text-decoration:underline;" onclick="closePaywallModal(); logoutUser()">다른 계정으로 로그인</button>
+      </div>
+    </div>
+  </div>
 
   <!-- 1:1 Consultation Modal -->
   <div id="consultModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalHeading">
@@ -2075,6 +2361,216 @@
       }
     };
 
+    const STORAGE_USERS_KEY = "tubeauto_users_v1";
+    const STORAGE_SESSION_KEY = "tubeauto_session_v1";
+    let authMode = "signup";
+    let pendingAction = null;
+
+    function loadUsers() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_USERS_KEY) || "{}");
+      } catch (e) {
+        return {};
+      }
+    }
+
+    function saveUsers(users) {
+      localStorage.setItem(STORAGE_USERS_KEY, JSON.stringify(users));
+    }
+
+    function getCurrentUser() {
+      const email = localStorage.getItem(STORAGE_SESSION_KEY);
+      if (!email) return null;
+      const users = loadUsers();
+      return users[email] || null;
+    }
+
+    function updateUserPoints(newPoints) {
+      const email = localStorage.getItem(STORAGE_SESSION_KEY);
+      if (!email) return;
+      const users = loadUsers();
+      if (users[email]) {
+        users[email].points = Math.max(0, newPoints);
+        saveUsers(users);
+      }
+      renderAuthUI();
+    }
+
+    function renderAuthUI() {
+      const user = getCurrentUser();
+      const authBtn = document.getElementById("authHeaderBtn");
+      const pointsPill = document.getElementById("pointsPill");
+      const pointsPillText = document.getElementById("pointsPillText");
+      const logoutBtn = document.getElementById("userLogoutBtn");
+      const mobAuthBtn = document.getElementById("mobileAuthBtn");
+      const mobLogoutBtn = document.getElementById("mobileLogoutBtn");
+      const mobNick = document.getElementById("mobileUserNick");
+
+      if (user) {
+        authBtn.style.display = "none";
+        pointsPill.style.display = "inline-flex";
+        pointsPillText.textContent = `잔여 포인트: ${user.points}/3`;
+        pointsPill.classList.remove("low", "empty");
+        if (user.points === 0) pointsPill.classList.add("empty");
+        else if (user.points === 1) pointsPill.classList.add("low");
+        logoutBtn.style.display = "inline-flex";
+        mobAuthBtn.style.display = "none";
+        mobLogoutBtn.style.display = "inline-flex";
+        mobNick.textContent = `${user.nickname} · ${user.points}/3`;
+      } else {
+        authBtn.style.display = "inline-flex";
+        pointsPill.style.display = "none";
+        logoutBtn.style.display = "none";
+        mobAuthBtn.style.display = "inline-flex";
+        mobLogoutBtn.style.display = "none";
+      }
+    }
+
+    function switchAuthTab(mode) {
+      authMode = mode;
+      const isSignup = mode === "signup";
+      document.getElementById("authTabSignup").classList.toggle("active", isSignup);
+      document.getElementById("authTabLogin").classList.toggle("active", !isSignup);
+      document.getElementById("authNickGroup").style.display = isSignup ? "block" : "none";
+      document.getElementById("authModalHeading").textContent = isSignup
+        ? "회원가입 · 무료 3회 이용권 받기"
+        : "회원 로그인 · 잔여 이용권 불러오기";
+      document.getElementById("authBannerMsg").innerHTML = isSignup
+        ? "가입 즉시 100% 칼카피 프롬프트·팩 생성 <strong>무료 3회 이용권(3/3)</strong>이 지급됩니다."
+        : "기존 가입하신 이메일/아이디로 로그인하시면 잔여 포인트가 그대로 복원됩니다.";
+      document.getElementById("authSubmitBtn").textContent = isSignup
+        ? "가입하고 무료 3회 이용권 받기"
+        : "로그인하기";
+    }
+
+    function openAuthModal(mode, customMsg) {
+      switchAuthTab(mode || "signup");
+      if (customMsg) {
+        document.getElementById("authBannerMsg").innerHTML = customMsg;
+      }
+      document.getElementById("authModal").classList.add("open");
+    }
+
+    function closeAuthModal() {
+      document.getElementById("authModal").classList.remove("open");
+    }
+
+    function finishAuthLogin(email) {
+      localStorage.setItem(STORAGE_SESSION_KEY, email);
+      renderAuthUI();
+      closeAuthModal();
+      const user = getCurrentUser();
+      showToast(`✓ ${user.nickname}님 환영합니다! (잔여 포인트: ${user.points}/3)`);
+      if (pendingAction) {
+        const fn = pendingAction;
+        pendingAction = null;
+        fn();
+      }
+    }
+
+    function handleAuthSubmit(e) {
+      e.preventDefault();
+      const email = document.getElementById("authEmail").value.trim().toLowerCase();
+      const pw = document.getElementById("authPassword").value.trim();
+      const nick = document.getElementById("authNickname").value.trim() || email.split("@")[0] || "크리에이터";
+      if (!email || pw.length < 4) {
+        showToast("이메일/아이디와 비밀번호(4자 이상)를 입력해 주세요");
+        return;
+      }
+      const users = loadUsers();
+      if (authMode === "signup") {
+        if (users[email]) {
+          if (users[email].pw !== pw) {
+            showToast("이미 가입된 계정입니다. 로그인 탭을 이용해 주세요");
+            switchAuthTab("login");
+            return;
+          }
+        } else {
+          users[email] = { email, pw, nickname: nick, points: 3, createdAt: Date.now() };
+          saveUsers(users);
+        }
+        finishAuthLogin(email);
+      } else {
+        if (!users[email]) {
+          users[email] = { email, pw, nickname: nick, points: 3, createdAt: Date.now() };
+          saveUsers(users);
+          finishAuthLogin(email);
+          return;
+        }
+        if (users[email].pw !== pw) {
+          showToast("비밀번호가 일치하지 않습니다");
+          return;
+        }
+        finishAuthLogin(email);
+      }
+    }
+
+    function quickDemoSignup() {
+      const users = loadUsers();
+      const demoEmail = "demo_" + Math.floor(1000 + Math.random() * 9000) + "@trial.kr";
+      users[demoEmail] = { email: demoEmail, pw: "demo1234", nickname: "무료체험회원", points: 3, createdAt: Date.now() };
+      saveUsers(users);
+      finishAuthLogin(demoEmail);
+    }
+
+    function logoutUser() {
+      localStorage.removeItem(STORAGE_SESSION_KEY);
+      renderAuthUI();
+      showToast("로그아웃되었습니다");
+    }
+
+    function openPaywallModal(customMsg) {
+      const user = getCurrentUser();
+      const pts = user ? user.points : 0;
+      document.getElementById("paywallHeading").textContent =
+        pts === 0 ? "무료 3회 이용권을 모두 사용하셨습니다" : `보유 이용권: ${pts}/3 · 플랜 안내`;
+      document.getElementById("paywallSubMsg").textContent =
+        customMsg ||
+        (pts === 0
+          ? "무료 체험 3회(3/3)를 모두 사용하셨습니다. 크몽 5,000원 체험권 또는 월 30만 원 올인원 구독으로 무제한 생성하세요!"
+          : `현재 잔여 무료 이용권이 ${pts}회 남았습니다. 구독 전환 시 모든 제한이 해제됩니다.`);
+      document.getElementById("paywallUserInfo").textContent = user
+        ? `현재 계정: ${user.nickname} (${user.email}) · 잔여 ${user.points}/3`
+        : "";
+      document.getElementById("paywallModal").classList.add("open");
+    }
+
+    function closePaywallModal() {
+      document.getElementById("paywallModal").classList.remove("open");
+    }
+
+    function openAccountOrPaywall() {
+      openPaywallModal();
+    }
+
+    function startFreeTrialOrScroll() {
+      const user = getCurrentUser();
+      if (!user) {
+        openAuthModal("signup");
+      } else if (user.points > 0) {
+        document.getElementById("demo").scrollIntoView({ behavior: "smooth" });
+        showToast(`✓ 현재 무료 이용권 ${user.points}/3 보유 중입니다`);
+      } else {
+        openPaywallModal();
+      }
+    }
+
+    function consumePoint(actionLabel, callback) {
+      const user = getCurrentUser();
+      if (!user) {
+        pendingAction = () => consumePoint(actionLabel, callback);
+        openAuthModal("signup", `<strong>${actionLabel}</strong> 실행을 위해 가입하시면 <strong>무료 3회 이용권(3/3)</strong>이 즉시 지급됩니다!`);
+        return;
+      }
+      if (user.points <= 0) {
+        openPaywallModal();
+        return;
+      }
+      const nextPoints = user.points - 1;
+      updateUserPoints(nextPoints);
+      callback(nextPoints);
+    }
+
     let currentTabKey = "longform";
 
     function selectDemoTab(key, btnEl) {
@@ -2096,6 +2592,8 @@
       document.getElementById("demoTags").innerHTML = data.tags
         .map(t => `<span class="spec-tag">${t}</span>`)
         .join("");
+      const genBox = document.getElementById("demoGeneratedOutput");
+      if (genBox) genBox.classList.remove("show");
     }
 
     function showToast(msg) {
@@ -2103,7 +2601,7 @@
       toast.textContent = msg;
       toast.classList.add("show");
       clearTimeout(window.__toastTimer);
-      window.__toastTimer = setTimeout(() => toast.classList.remove("show"), 2400);
+      window.__toastTimer = setTimeout(() => toast.classList.remove("show"), 2600);
     }
 
     function copyText(txt, label) {
@@ -2129,33 +2627,49 @@
     }
 
     function copySamplePrompt(key) {
-      copyText(SAMPLE_PROMPTS[key], "✓ 100% 칼카피 프롬프트가 클립보드에 복사되었습니다");
+      consumePoint("1클릭 칼카피 프롬프트 복사", (rem) => {
+        copyText(SAMPLE_PROMPTS[key], `✓ 프롬프트 복사 완료! (잔여 포인트: ${rem}/3)`);
+      });
     }
 
     function copyCurrentDemoPrompt() {
-      copyText(DEMO_DATA[currentTabKey].prompt, "✓ 선택한 플랫폼 칼카피 프롬프트가 복사되었습니다");
+      consumePoint("플랫폼 칼카피 프롬프트 복사", (rem) => {
+        copyText(DEMO_DATA[currentTabKey].prompt, `✓ 플랫폼 프롬프트 복사 완료! (잔여 포인트: ${rem}/3)`);
+      });
+    }
+
+    function generateDemoPack() {
+      consumePoint("원클릭 100% 칼카피 팩 생성", (rem) => {
+        const data = DEMO_DATA[currentTabKey];
+        const genBox = document.getElementById("demoGeneratedOutput");
+        genBox.innerHTML = `<strong>✓ [생성 완료 · 잔여 ${rem}/3]</strong> ${data.title} 전용 100% 칼카피 패키지(프롬프트 + 샷리스트 + 썸네일 가이드)가 클립보드에 복사되었습니다.`;
+        genBox.classList.add("show");
+        copyText(data.prompt + "\n\n[" + data.deliverable + "]", `✓ 칼카피 팩 생성 완료! (잔여 포인트: ${rem}/3)`);
+      });
     }
 
     function downloadSampleTxt() {
-      const content = [
-        "=== TubeAuto Pro · 오늘의 1~3위 100% 칼카피 프롬프트 팩 (샘플) ===",
-        "",
-        SAMPLE_PROMPTS.geo,
-        "",
-        SAMPLE_PROMPTS.shorts,
-        "",
-        SAMPLE_PROMPTS.insta
-      ].join("\n");
-      const blob = new Blob([content], { type: "text/plain;charset=utf-8" });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = "tubeauto_top3_kalcopy_prompts_sample.txt";
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-      URL.revokeObjectURL(url);
-      showToast("✓ .txt 프롬프트 일괄 파일이 다운로드되었습니다");
+      consumePoint(".txt 프롬프트 일괄 다운로드", (rem) => {
+        const content = [
+          "=== TubeAuto Pro · 오늘의 1~3위 100% 칼카피 프롬프트 팩 (샘플) ===",
+          "",
+          SAMPLE_PROMPTS.geo,
+          "",
+          SAMPLE_PROMPTS.shorts,
+          "",
+          SAMPLE_PROMPTS.insta
+        ].join("\n");
+        const blob = new Blob([content], { type: "text/plain;charset=utf-8" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "tubeauto_top3_kalcopy_prompts_sample.txt";
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+        showToast(`✓ .txt 일괄 다운로드 완료! (잔여 포인트: ${rem}/3)`);
+      });
     }
 
     function toggleFaq(btn) {
@@ -2180,20 +2694,28 @@
       const goal = document.getElementById("consultGoal").value;
       const stage = document.getElementById("consultStage").value;
       const note = document.getElementById("consultNote").value.trim() || "없음";
+      const planTitle = document.getElementById("modalHeading").textContent;
       const msg = [
-        "[TubeAuto Pro 월 30만 원 · 30일 수창 구독 상담 신청]",
+        `[TubeAuto Pro · ${planTitle}]`,
         `- 희망 플랫폼: ${goal}`,
         `- 현재 단계: ${stage}`,
         `- 문의 내용: ${note}`
       ].join("\n");
-      copyText(msg, "✓ 맞춤 상담 신청서가 복사되었습니다. 상담창에 붙여넣어 주세요!");
+      copyText(msg, "✓ 맞춤 신청서가 복사되었습니다. 크몽/상담창에 붙여넣어 주세요!");
     }
 
     document.getElementById("consultModal").addEventListener("click", function (e) {
       if (e.target === this) closeConsultModal();
     });
+    document.getElementById("authModal").addEventListener("click", function (e) {
+      if (e.target === this) closeAuthModal();
+    });
+    document.getElementById("paywallModal").addEventListener("click", function (e) {
+      if (e.target === this) closePaywallModal();
+    });
 
     selectDemoTab("longform", document.querySelector(".tab-btn"));
+    renderAuthUI();
   </script>
 </body>
 </html>
