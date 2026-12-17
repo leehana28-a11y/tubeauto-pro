@@ -1,0 +1,2199 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TubeAuto Pro | 월 30만 원 · 30일 수창 완성 100% 칼카피 툴 구독</title>
+  <meta name="description" content="혼자 감으로 헤매지 마세요 — 매일 카테고리별 1~3위 100% 칼카피 소재 + 원클릭 툴로 30일 수창 완성. 제미나이 파티원 월 5만 원 초저비용 자동화 세팅, 공동 에셋 100종+, 2인 1조 & 1:1 영상 피드백." />
+  <meta property="og:title" content="TubeAuto Pro | 30일 수창 완성 · 100% 칼카피 툴 구독" />
+  <meta property="og:description" content="매일 카테고리별 1~3위 100% 칼카피 소재 + 원클릭 프롬프트 복사 & 툴로 30일 수창(YPP) 달성부터 쇼핑·다국어·인스타·클립 확장까지." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://leehana28-a11y.github.io/tubeauto-pro/" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-0: #05070A;
+      --bg-1: #0A0E14;
+      --bg-2: #101620;
+      --bg-card: rgba(16, 22, 32, 0.78);
+      --border: rgba(255, 255, 255, 0.09);
+      --border-strong: rgba(255, 255, 255, 0.16);
+      --emerald: #00FF88;
+      --emerald-dim: rgba(0, 255, 136, 0.12);
+      --emerald-glow: rgba(0, 255, 136, 0.28);
+      --gold: #E5C17B;
+      --gold-bright: #F6DC9E;
+      --gold-dim: rgba(229, 193, 123, 0.13);
+      --text-1: #F4F7FB;
+      --text-2: #A8B3C5;
+      --text-3: #6F7C91;
+      --danger: #FF5D73;
+      --radius-lg: 22px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --max-w: 1200px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg-0);
+      color: var(--text-1);
+      font-family: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      background:
+        radial-gradient(900px 520px at 14% -6%, rgba(0, 255, 136, 0.11), transparent 62%),
+        radial-gradient(760px 480px at 88% 8%, rgba(229, 193, 123, 0.10), transparent 60%),
+        var(--bg-0);
+      color: var(--text-1);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: inherit;
+    }
+
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+
+    .display {
+      font-family: "Outfit", "Pretendard Variable", sans-serif;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Ambient subtle grid */
+    .bg-grid {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: -1;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+      background-size: 64px 64px;
+      mask-image: radial-gradient(ellipse 80% 60% at 50% 15%, #000 35%, transparent 100%);
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      background: rgba(5, 7, 10, 0.78);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      font-size: 1.05rem;
+      white-space: nowrap;
+    }
+
+    .brand-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, rgba(0, 255, 136, 0.2), rgba(229, 193, 123, 0.18));
+      border: 1px solid rgba(0, 255, 136, 0.45);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 0 20px rgba(0, 255, 136, 0.18);
+      flex-shrink: 0;
+    }
+
+    .brand-pill {
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: var(--emerald-dim);
+      color: var(--emerald);
+      border: 1px solid rgba(0, 255, 136, 0.35);
+      letter-spacing: 0.04em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      color: var(--text-2);
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: var(--text-1);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-weight: 700;
+      border-radius: 12px;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease, border-color 0.18s ease;
+      white-space: nowrap;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #00FF88 0%, #19D97F 100%);
+      color: #04110A;
+      padding: 12px 22px;
+      font-size: 0.95rem;
+      box-shadow: 0 10px 28px rgba(0, 255, 136, 0.25);
+    }
+
+    .btn-primary:hover {
+      box-shadow: 0 14px 34px rgba(0, 255, 136, 0.38);
+      transform: translateY(-1px);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #F6DC9E 0%, #D9AE5B 100%);
+      color: #161005;
+      padding: 13px 24px;
+      font-size: 0.96rem;
+      box-shadow: 0 10px 28px rgba(229, 193, 123, 0.22);
+    }
+
+    .btn-gold:hover {
+      box-shadow: 0 14px 34px rgba(229, 193, 123, 0.35);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-strong);
+      color: var(--text-1);
+      padding: 12px 20px;
+      font-size: 0.94rem;
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(229, 193, 123, 0.55);
+    }
+
+    .btn-sm {
+      padding: 9px 15px;
+      font-size: 0.85rem;
+      border-radius: 10px;
+    }
+
+    .mobile-toggle {
+      display: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: rgba(255, 255, 255, 0.04);
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0 48px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(0, 255, 136, 0.12), rgba(229, 193, 123, 0.12));
+      border: 1px solid rgba(0, 255, 136, 0.30);
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--gold-bright);
+      margin-bottom: 20px;
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 0 4px rgba(0, 255, 136, 0.22);
+      flex-shrink: 0;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.95rem, 3.6vw, 3.15rem);
+      line-height: 1.24;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 20px;
+      word-break: keep-all;
+    }
+
+    .hero h1 .accent-emerald {
+      color: var(--emerald);
+    }
+
+    .hero h1 .accent-gold {
+      background: linear-gradient(120deg, #FFF1C9 0%, #E5C17B 55%, #00FF88 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-sub {
+      font-size: 1.05rem;
+      color: var(--text-2);
+      line-height: 1.72;
+      margin-bottom: 28px;
+      word-break: keep-all;
+      max-width: 590px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 30px;
+    }
+
+    .hero-trust-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+    }
+
+    .trust-stat {
+      background: rgba(255, 255, 255, 0.025);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+
+    .trust-stat strong {
+      display: block;
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--gold-bright);
+      letter-spacing: -0.02em;
+    }
+
+    .trust-stat span {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--text-2);
+      margin-top: 2px;
+      word-break: keep-all;
+    }
+
+    /* Live Radar Console Widget */
+    .radar-console {
+      background: linear-gradient(160deg, rgba(18, 26, 38, 0.94), rgba(9, 13, 20, 0.96));
+      border: 1px solid rgba(0, 255, 136, 0.25);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow:
+        0 28px 65px rgba(0, 0, 0, 0.65),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      position: relative;
+    }
+
+    .console-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 14px;
+    }
+
+    .console-title {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text-1);
+    }
+
+    .console-badge {
+      font-size: 0.72rem;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--gold-dim);
+      color: var(--gold-bright);
+      border: 1px solid rgba(229, 193, 123, 0.32);
+      font-weight: 700;
+    }
+
+    .radar-list {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .radar-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 13px 14px;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .radar-card:hover {
+      border-color: rgba(0, 255, 136, 0.4);
+      background: rgba(0, 255, 136, 0.04);
+    }
+
+    .radar-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .rank-tag {
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: rgba(0, 255, 136, 0.14);
+      color: var(--emerald);
+      border: 1px solid rgba(0, 255, 136, 0.32);
+    }
+
+    .rank-tag.gold {
+      background: var(--gold-dim);
+      color: var(--gold-bright);
+      border-color: rgba(229, 193, 123, 0.38);
+    }
+
+    .safety-tag {
+      font-size: 0.72rem;
+      color: var(--text-2);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .radar-card h3 {
+      font-size: 0.94rem;
+      font-weight: 700;
+      margin-bottom: 7px;
+      word-break: keep-all;
+    }
+
+    .radar-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.76rem;
+      color: var(--text-3);
+    }
+
+    .radar-metrics {
+      display: flex;
+      gap: 10px;
+      color: var(--text-2);
+    }
+
+    .copy-mini-btn {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: 8px;
+      background: rgba(0, 255, 136, 0.14);
+      color: var(--emerald);
+      border: 1px solid rgba(0, 255, 136, 0.35);
+      transition: background 0.18s ease;
+    }
+
+    .copy-mini-btn:hover {
+      background: rgba(0, 255, 136, 0.24);
+    }
+
+    .console-footer {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .console-footer-note {
+      font-size: 0.78rem;
+      color: var(--text-2);
+    }
+
+    /* Section Commons */
+    section {
+      padding: 72px 0;
+      scroll-margin-top: 84px;
+    }
+
+    .hero-grid > *,
+    .pillars-grid > *,
+    .roadmap-wrap > *,
+    .demo-grid > *,
+    .pricing-grid > * {
+      min-width: 0;
+    }
+
+    .section-head {
+      max-width: 720px;
+      margin-bottom: 40px;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--emerald);
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-size: clamp(1.55rem, 2.8vw, 2.35rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.28;
+      margin-bottom: 12px;
+      word-break: keep-all;
+    }
+
+    .section-desc {
+      font-size: 1rem;
+      color: var(--text-2);
+      word-break: keep-all;
+    }
+
+    /* 4 Pillars Grid */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .pillar-card {
+      background: linear-gradient(155deg, rgba(16, 22, 32, 0.88), rgba(10, 14, 20, 0.94));
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      position: relative;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .pillar-card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(0, 255, 136, 0.35);
+    }
+
+    .pillar-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+    }
+
+    .pillar-num {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--gold-bright);
+      background: var(--gold-dim);
+      border: 1px solid rgba(229, 193, 123, 0.32);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .pillar-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--emerald-dim);
+      border: 1px solid rgba(0, 255, 136, 0.28);
+      display: grid;
+      place-items: center;
+      color: var(--emerald);
+    }
+
+    .pillar-card h3 {
+      font-size: 1.24rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+      letter-spacing: -0.02em;
+      word-break: keep-all;
+    }
+
+    .pillar-card p {
+      font-size: 0.95rem;
+      color: var(--text-2);
+      margin-bottom: 16px;
+      word-break: keep-all;
+    }
+
+    .pillar-bullets {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .pillar-bullets li {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 0.88rem;
+      color: var(--text-1);
+      word-break: keep-all;
+    }
+
+    .check-dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: rgba(0, 255, 136, 0.14);
+      color: var(--emerald);
+      display: inline-grid;
+      place-items: center;
+      font-size: 0.72rem;
+      font-weight: 800;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    /* Roadmap & Flywheel */
+    .roadmap-wrap {
+      display: grid;
+      grid-template-columns: 1fr 1fr 0.95fr;
+      gap: 18px;
+    }
+
+    .course-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .course-card.course-1 {
+      border-color: rgba(0, 255, 136, 0.34);
+    }
+
+    .course-card.course-2 {
+      border-color: rgba(229, 193, 123, 0.34);
+    }
+
+    .course-badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 8px;
+      margin-bottom: 14px;
+    }
+
+    .course-1 .course-badge {
+      background: var(--emerald-dim);
+      color: var(--emerald);
+    }
+
+    .course-2 .course-badge {
+      background: var(--gold-dim);
+      color: var(--gold-bright);
+    }
+
+    .course-card h3 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+      word-break: keep-all;
+    }
+
+    .course-card p {
+      font-size: 0.92rem;
+      color: var(--text-2);
+      margin-bottom: 18px;
+      word-break: keep-all;
+    }
+
+    .step-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .step-list li {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 0.86rem;
+      color: var(--text-1);
+    }
+
+    .step-list li strong {
+      color: var(--gold-bright);
+      margin-right: 6px;
+    }
+
+    .flywheel-card {
+      background: linear-gradient(165deg, rgba(229, 193, 123, 0.09), rgba(0, 255, 136, 0.06));
+      border: 1px solid rgba(229, 193, 123, 0.3);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .flywheel-loop {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .flywheel-node {
+      background: rgba(5, 7, 10, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 11px;
+      padding: 11px 13px;
+      font-size: 0.86rem;
+    }
+
+    .flywheel-node span {
+      display: block;
+      font-size: 0.74rem;
+      color: var(--emerald);
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    /* Interactive Demo Tabs */
+    .demo-shell {
+      background: linear-gradient(160deg, rgba(16, 22, 32, 0.92), rgba(7, 10, 15, 0.96));
+      border: 1px solid var(--border-strong);
+      border-radius: 24px;
+      padding: 26px;
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.52);
+    }
+
+    .tab-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 18px;
+    }
+
+    .tab-btn {
+      padding: 11px 18px;
+      border-radius: 12px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--text-2);
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid var(--border);
+      transition: all 0.18s ease;
+    }
+
+    .tab-btn:hover {
+      color: var(--text-1);
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .tab-btn.active {
+      background: linear-gradient(135deg, rgba(0, 255, 136, 0.18), rgba(229, 193, 123, 0.14));
+      color: var(--emerald);
+      border-color: rgba(0, 255, 136, 0.5);
+      box-shadow: 0 0 22px rgba(0, 255, 136, 0.14);
+    }
+
+    .demo-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .demo-visual {
+      background: #070A0F;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .mockup-stage {
+      min-height: 250px;
+      border-radius: 14px;
+      background: radial-gradient(circle at 30% 25%, rgba(0, 255, 136, 0.14), transparent 55%),
+                  linear-gradient(145deg, #101723, #090D14);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .mockup-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.76rem;
+      color: var(--text-2);
+    }
+
+    .mockup-chip {
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: rgba(0, 255, 136, 0.14);
+      color: var(--emerald);
+      font-weight: 700;
+    }
+
+    .mockup-body {
+      margin: 16px 0;
+    }
+
+    .mockup-thumb-preview {
+      border-radius: 12px;
+      padding: 16px;
+      background: linear-gradient(135deg, rgba(229, 193, 123, 0.16), rgba(0, 255, 136, 0.08));
+      border: 1px solid rgba(229, 193, 123, 0.34);
+    }
+
+    .mockup-thumb-preview .line1 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #FFFFFF;
+      margin-bottom: 4px;
+    }
+
+    .mockup-thumb-preview .line2 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--emerald);
+    }
+
+    .carousel-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    .slide-mini {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(229, 193, 123, 0.28);
+      border-radius: 8px;
+      padding: 10px 8px;
+      text-align: center;
+      font-size: 0.74rem;
+    }
+
+    .slide-mini b {
+      display: block;
+      color: var(--gold-bright);
+      margin-bottom: 3px;
+    }
+
+    .mockup-timeline {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .tl-seg {
+      height: 8px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .tl-seg.hook {
+      width: 24%;
+      background: var(--emerald);
+    }
+
+    .tl-seg.mid {
+      width: 52%;
+      background: var(--gold);
+    }
+
+    .tl-seg.cta {
+      width: 24%;
+      background: #4E8CFF;
+    }
+
+    .demo-spec {
+      background: rgba(255, 255, 255, 0.025);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .demo-spec h3 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .demo-spec p {
+      font-size: 0.92rem;
+      color: var(--text-2);
+      word-break: keep-all;
+    }
+
+    .prompt-box {
+      background: #06090E;
+      border: 1px solid rgba(0, 255, 136, 0.26);
+      border-radius: 12px;
+      padding: 14px;
+    }
+
+    .prompt-box-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+      font-size: 0.76rem;
+      color: var(--gold-bright);
+      font-weight: 700;
+    }
+
+    .prompt-code {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.79rem;
+      line-height: 1.55;
+      color: #C9F5DF;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
+    .spec-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .spec-tag {
+      font-size: 0.78rem;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      color: var(--text-1);
+    }
+
+    /* Pricing */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .pricing-card {
+      background: linear-gradient(155deg, rgba(18, 25, 37, 0.96), rgba(8, 12, 18, 0.98));
+      border: 1.5px solid rgba(229, 193, 123, 0.5);
+      border-radius: 24px;
+      padding: 32px;
+      box-shadow: 0 28px 64px rgba(0, 0, 0, 0.58), 0 0 42px rgba(229, 193, 123, 0.08);
+      position: relative;
+    }
+
+    .pricing-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--gold-dim);
+      border: 1px solid rgba(229, 193, 123, 0.4);
+      color: var(--gold-bright);
+      font-size: 0.78rem;
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      margin: 12px 0 8px;
+      flex-wrap: wrap;
+    }
+
+    .price-amount {
+      font-size: clamp(2.1rem, 4vw, 3rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: var(--emerald);
+    }
+
+    .price-unit {
+      font-size: 1rem;
+      color: var(--text-2);
+      font-weight: 600;
+    }
+
+    .pricing-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin: 24px 0 28px;
+    }
+
+    .pricing-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 0.9rem;
+      color: var(--text-1);
+      word-break: keep-all;
+    }
+
+    .pricing-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .cost-compare-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .compare-row {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 15px 16px;
+    }
+
+    .compare-row.highlight {
+      border-color: rgba(0, 255, 136, 0.42);
+      background: rgba(0, 255, 136, 0.06);
+    }
+
+    .compare-label {
+      font-size: 0.78rem;
+      color: var(--text-2);
+      margin-bottom: 4px;
+    }
+
+    .compare-val {
+      font-size: 1.06rem;
+      font-weight: 800;
+    }
+
+    .compare-row.highlight .compare-val {
+      color: var(--emerald);
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-width: 900px;
+    }
+
+    .faq-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: border-color 0.2s ease;
+    }
+
+    .faq-item.open {
+      border-color: rgba(0, 255, 136, 0.36);
+    }
+
+    .faq-q {
+      width: 100%;
+      text-align: left;
+      padding: 19px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text-1);
+      word-break: keep-all;
+    }
+
+    .faq-chevron {
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.05);
+      display: grid;
+      place-items: center;
+      font-size: 0.9rem;
+      color: var(--emerald);
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+    }
+
+    .faq-item.open .faq-chevron {
+      transform: rotate(45deg);
+    }
+
+    .faq-a {
+      display: none;
+      padding: 0 22px 20px;
+      font-size: 0.93rem;
+      color: var(--text-2);
+      line-height: 1.7;
+      word-break: keep-all;
+    }
+
+    .faq-item.open .faq-a {
+      display: block;
+    }
+
+    /* Final CTA Band */
+    .cta-band {
+      background: linear-gradient(135deg, rgba(0, 255, 136, 0.12), rgba(229, 193, 123, 0.12));
+      border: 1px solid rgba(0, 255, 136, 0.32);
+      border-radius: 26px;
+      padding: 40px 36px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .cta-band h2 {
+      font-size: clamp(1.4rem, 2.5vw, 2rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+      word-break: keep-all;
+    }
+
+    .cta-band p {
+      color: var(--text-2);
+      font-size: 0.96rem;
+      word-break: keep-all;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 36px 0 48px;
+      color: var(--text-3);
+      font-size: 0.85rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      color: var(--text-2);
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(3, 5, 8, 0.82);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      width: 100%;
+      max-width: 500px;
+      background: #0D121B;
+      border: 1px solid rgba(0, 255, 136, 0.35);
+      border-radius: 22px;
+      padding: 26px;
+      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.72);
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .modal-head h3 {
+      font-size: 1.18rem;
+      font-weight: 800;
+    }
+
+    .modal-close {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text-1);
+      font-size: 1.1rem;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.82rem;
+      color: var(--text-2);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 11px 13px;
+      border-radius: 10px;
+      background: #06090E;
+      border: 1px solid var(--border-strong);
+      color: var(--text-1);
+      font-family: inherit;
+      font-size: 0.92rem;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 120;
+      padding: 12px 18px;
+      border-radius: 12px;
+      background: #0D1712;
+      border: 1px solid rgba(0, 255, 136, 0.55);
+      color: var(--emerald);
+      font-size: 0.88rem;
+      font-weight: 700;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.55);
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(10px);
+      transition: all 0.2s ease;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Mobile Drawer */
+    .mobile-menu {
+      display: none;
+      padding: 14px 24px 20px;
+      border-top: 1px solid var(--border);
+      background: rgba(5, 7, 10, 0.97);
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .mobile-menu.open {
+      display: flex;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1024px) {
+      .hero-grid,
+      .roadmap-wrap,
+      .demo-grid,
+      .pricing-grid {
+        grid-template-columns: 1fr;
+      }
+      .pillars-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 0 16px;
+      }
+      .header-inner {
+        height: 64px;
+        gap: 8px;
+      }
+      .brand {
+        font-size: 0.94rem;
+        gap: 7px;
+      }
+      .brand-icon {
+        width: 30px;
+        height: 30px;
+      }
+      .brand-pill {
+        display: none;
+      }
+      .nav-links,
+      .header-actions .btn-outline {
+        display: none;
+      }
+      .mobile-toggle {
+        display: inline-flex;
+        width: 36px;
+        height: 36px;
+      }
+      .hero {
+        padding: 32px 0 28px;
+      }
+      section {
+        padding: 44px 0;
+        scroll-margin-top: 72px;
+      }
+      .hero-trust-row {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .pricing-list {
+        grid-template-columns: 1fr;
+      }
+      .carousel-strip {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .demo-shell,
+      .pricing-card,
+      .cost-compare-card,
+      .cta-band {
+        padding: 20px;
+      }
+      .header-actions .btn-primary {
+        padding: 8px 12px;
+        font-size: 0.78rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00FF88" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"></circle>
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 3v4M21 12h-4"></path>
+          </svg>
+        </span>
+        <span class="display">TUBEAUTO PRO</span>
+        <span class="brand-pill mono">RADAR LIVE</span>
+      </a>
+
+      <nav class="nav-links" aria-label="주 메뉴">
+        <a href="#features">4대 핵심 가치</a>
+        <a href="#roadmap">1·2코스 로드맵</a>
+        <a href="#demo">플랫폼 데모</a>
+        <a href="#pricing">월 30만 구독</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-outline btn-sm" onclick="openConsultModal('1:1 상담 신청')">1:1 상담</button>
+        <a href="#pricing" class="btn btn-primary btn-sm">구독 시작하기</a>
+        <button type="button" class="mobile-toggle" aria-label="모바일 메뉴 열기" onclick="toggleMobileMenu()">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="mobile-menu">
+      <a href="#features" onclick="toggleMobileMenu()">4대 핵심 가치</a>
+      <a href="#roadmap" onclick="toggleMobileMenu()">1·2코스 로드맵</a>
+      <a href="#demo" onclick="toggleMobileMenu()">플랫폼 데모</a>
+      <a href="#pricing" onclick="toggleMobileMenu()">월 30만 구독</a>
+      <a href="#faq" onclick="toggleMobileMenu()">FAQ</a>
+      <button type="button" class="btn btn-outline btn-sm" onclick="toggleMobileMenu(); openConsultModal('1:1 상담 신청')">1:1 상담 신청</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>월 30만 원 · 30일 수창(YPP) 완성 100% 칼카피 소재 + 원클릭 툴 구독</span>
+          </div>
+
+          <h1>
+            혼자 감으로 헤매지 마세요 —<br />
+            <span class="accent-emerald">매일 카테고리별 1~3위 100% 칼카피 소재</span> +<br />
+            <span class="accent-gold">원클릭 툴로 30일 수창 완성</span>
+          </h1>
+
+          <p class="hero-sub">
+            특정 1명만 수천만 원 버는 화려한 말 대신, 매일 검증된 100% 칼카피 소재와 툴을 그대로 받아 함께 30일 수창을 완성하고 실측 인증으로 증명합니다.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#pricing" class="btn btn-primary">월 300,000원 구독 신청</a>
+            <a href="#demo" class="btn btn-outline">플랫폼별 작동 데모 보기</a>
+          </div>
+
+          <div class="hero-trust-row">
+            <div class="trust-stat">
+              <strong class="display">30 DAYS</strong>
+              <span>1코스 수창(YPP) 완주</span>
+            </div>
+            <div class="trust-stat">
+              <strong class="display">TOP 1~3</strong>
+              <span>매일 칼카피 소재 큐레이션</span>
+            </div>
+            <div class="trust-stat">
+              <strong class="display">월 5만 원</strong>
+              <span>제미나이 파티원 가동</span>
+            </div>
+            <div class="trust-stat">
+              <strong class="display">100종+</strong>
+              <span>공동 SFX·모션·썸네일</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Radar Console -->
+        <aside class="radar-console" aria-label="오늘의 카테고리별 1~3위 소재 레이더 미리보기">
+          <div class="console-top">
+            <div class="console-title">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span class="display">TUBEAUTO RADAR · TODAY TOP 3</span>
+            </div>
+            <span class="console-badge">4숫자 커트라인 통과</span>
+          </div>
+
+          <div class="radar-list">
+            <article class="radar-card">
+              <div class="radar-card-head">
+                <span class="rank-tag">글로벌 지정학 · 1위</span>
+                <span class="safety-tag">공정이용 안전도 98%</span>
+              </div>
+              <h3>구독자 1.2만 채널에서 48시간 만에 41만뷰 터진 12분 브리핑 구조</h3>
+              <div class="radar-meta">
+                <div class="radar-metrics mono">
+                  <span>VPH 8,540</span>
+                  <span>배수 34.1x</span>
+                </div>
+                <button type="button" class="copy-mini-btn" onclick="copySamplePrompt('geo')">1클릭 프롬프트 복사</button>
+              </div>
+            </article>
+
+            <article class="radar-card">
+              <div class="radar-card-head">
+                <span class="rank-tag gold">생활·쇼핑 쇼츠 · 2위</span>
+                <span class="safety-tag">공정이용 안전도 99%</span>
+              </div>
+              <h3>0.00초 훅 + 38초 반전 리듬 · 쇼핑 태그 전환형 숏폼 원형 포맷</h3>
+              <div class="radar-meta">
+                <div class="radar-metrics mono">
+                  <span>VPH 12,300</span>
+                  <span>리텐션 94%</span>
+                </div>
+                <button type="button" class="copy-mini-btn" onclick="copySamplePrompt('shorts')">1클릭 프롬프트 복사</button>
+              </div>
+            </article>
+
+            <article class="radar-card">
+              <div class="radar-card-head">
+                <span class="rank-tag">3D 정보·인스타 · 3위</span>
+                <span class="safety-tag">자체 3D/모션 100%</span>
+              </div>
+              <h3>비팔로워 도달 극대화 8장 풀블리드 호기심 캐러셀 + DM 자동 전환 구조</h3>
+              <div class="radar-meta">
+                <div class="radar-metrics mono">
+                  <span>저장률 11.8%</span>
+                  <span>멀티유즈 OK</span>
+                </div>
+                <button type="button" class="copy-mini-btn" onclick="copySamplePrompt('insta')">1클릭 프롬프트 복사</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="console-footer">
+            <span class="console-footer-note">유튜브 · 쇼츠 · 인스타 · 틱톡 · 클립 일괄 대응</span>
+            <button type="button" class="btn btn-outline btn-sm" onclick="downloadSampleTxt()">.txt 일괄 다운로드 체험</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 4 Core Pillars -->
+    <section id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker mono">4 CORE PILLARS</span>
+          <h2 class="section-title">구독하면 바로 받는 4가지 실전 무기고</h2>
+          <p class="section-desc">
+            소재 찾느라 하루를 다 쓰지 마세요. 데이터로 이미 검증된 1~3위 포맷, 원클릭 프롬프트, 초저비용 세팅, 공동 에셋과 1:1 피드백까지 한 번에 제공합니다.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-top">
+              <span class="pillar-num">PILLAR 01</span>
+              <span class="pillar-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <path d="m21 21-4.3-4.3"></path>
+                </svg>
+              </span>
+            </div>
+            <h3>자체 소재·프롬프트 레이더 툴</h3>
+            <p>매일 카테고리별 1~3위 100% 원형 칼카피 소재를 자동 큐레이션해 공급합니다.</p>
+            <ul class="pillar-bullets">
+              <li><span class="check-dot">✓</span><span>4숫자 커트라인 필터 + 공정이용/역신고 안전도 등급 실시간 표시</span></li>
+              <li><span class="check-dot">✓</span><span>카드마다 1클릭「100% 칼카피 프롬프트 복사」및 .txt 일괄 다운로드</span></li>
+              <li><span class="check-dot">✓</span><span>유튜브 롱폼·쇼츠·인스타·틱톡·네이버 클립 원소스 멀티유즈 변환</span></li>
+            </ul>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-top">
+              <span class="pillar-num">PILLAR 02</span>
+              <span class="pillar-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+                  <path d="M3 17l6-6 4 4 8-8"></path>
+                  <path d="M17 7h4v4"></path>
+                </svg>
+              </span>
+            </div>
+            <h3>1코스(30일 수창) → 2코스(수익 확장)</h3>
+            <p>처음부터 욕심내다 포기하지 않도록 단계별 성장 로드맵을 분리해 설계했습니다.</p>
+            <ul class="pillar-bullets">
+              <li><span class="check-dot">✓</span><span>1코스 (0~30일): 100% 칼카피 소재 그대로 받아 30일 수창(YPP) 완주 집중</span></li>
+              <li><span class="check-dot">✓</span><span>2코스 (수창 이후): 유튜브 쇼핑(가격 비공개+상품 태그) 즉시 수익 연동</span></li>
+              <li><span class="check-dot">✓</span><span>RPM 상위 10개국 다국어 자막 · 인스타 캐러셀 · 네이버 클립 브랜드커넥트 확장</span></li>
+            </ul>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-top">
+              <span class="pillar-num">PILLAR 03</span>
+              <span class="pillar-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+                  <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                </svg>
+              </span>
+            </div>
+            <h3>제미나이 파티원 월 5만 원 초저비용 가동</h3>
+            <p>수백만 원 외주나 고가 유료 API를 덕지덕지 붙이지 않아도 가동되는 현실적인 세팅입니다.</p>
+            <ul class="pillar-bullets">
+              <li><span class="check-dot">✓</span><span>「제미나이 파티원 월 5만 원 1계정」중심의 실전 자동화 워크플로우</span></li>
+              <li><span class="check-dot">✓</span><span>대본·프롬프트·다국어·메타데이터 생성을 고정비 5만 원대 구조로 통합</span></li>
+              <li><span class="check-dot">✓</span><span>초보자도 당일 세팅 가능한 단계별 복붙 템플릿 제공</span></li>
+            </ul>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-top">
+              <span class="pillar-num">PILLAR 04</span>
+              <span class="pillar-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </span>
+            </div>
+            <h3>공동 에셋 100종+ &amp; 2인 1조 + 1:1 피드백</h3>
+            <p>혼자 만들다 멈추는 가장 큰 원인인 에셋 부족과 감 잃음을 팀 시스템으로 해결합니다.</p>
+            <ul class="pillar-bullets">
+              <li><span class="check-dot">✓</span><span>쇼츠·롱폼 필수 효과음 100종+ · 모션 카드 · 3단 극대비 썸네일 공식 공유</span></li>
+              <li><span class="check-dot">✓</span><span>2인 1조 페이스메이커 편성 + 소그룹 인증 루틴으로 매일 실행력 유지</span></li>
+              <li><span class="check-dot">✓</span><span>1:1 채팅방 영상 피드백으로 0.00초 훅·자막·썸네일 이탈 지점 즉시 교정</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2-Stage Roadmap & Flywheel -->
+    <section id="roadmap">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker mono">GROWTH ARCHITECTURE</span>
+          <h2 class="section-title">1코스 30일 수창부터 2코스 다채널 수익 확장까지</h2>
+          <p class="section-desc">
+            단기 수창 돌파 후 끝나는 구조가 아니라, 한 번 만든 소재를 5개 플랫폼·10개국 언어로 복제해 수익 파이프라인을 넓히는 구조입니다.
+          </p>
+        </div>
+
+        <div class="roadmap-wrap">
+          <div class="course-card course-1">
+            <div>
+              <span class="course-badge">COURSE 01 · DAY 1 ~ 30</span>
+              <h3>30일 수창(YPP) 달성 집중 코스</h3>
+              <p>불필요한 창작 고민을 0%로 줄이고, 레이더 툴이 매일 뽑아주는 1~3위 칼카피 소재 그대로 실행력에만 집중합니다.</p>
+              <ul class="step-list">
+                <li><strong>STEP 1</strong>레이더 1~3위 소재 선택 및 프롬프트 1클릭 복사</li>
+                <li><strong>STEP 2</strong>제미나이 파티원(월 5만) 기반 구어체 말대본·샷리스트 생성</li>
+                <li><strong>STEP 3</strong>공동 SFX 100종+ · 3단 극대비 썸네일 적용 후 예약 발행</li>
+                <li><strong>STEP 4</strong>1:1 채팅방 영상 피드백으로 CTR·시청지속시간 즉시 보완</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="course-card course-2">
+            <div>
+              <span class="course-badge">COURSE 02 · DAY 31+</span>
+              <h3>수창 이후 4대 수익 다각화 코스</h3>
+              <p>YPP 승인 이후에는 동일 소재를 고단가 쇼핑·해외 RPM·SNS 퍼널로 확장해 계정당 기대 수익을 끌어올립니다.</p>
+              <ul class="step-list">
+                <li><strong>확장 A</strong>유튜브 쇼핑(가격 비공개+상품 태그) 전 영상 자동 연계</li>
+                <li><strong>확장 B</strong>RPM 상위 10개국 다국어 자막·제목·설명 일괄 확장</li>
+                <li><strong>확장 C</strong>인스타그램 8장 풀블리드 호기심 캐러셀 → DM 전환</li>
+                <li><strong>확장 D</strong>틱톡 · 네이버 클립 62초+ 리워드 &amp; 브랜드커넥트 연동</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="flywheel-card">
+            <div>
+              <span class="course-badge" style="background: rgba(255,255,255,0.08); color: var(--gold-bright);">PROOF FLYWHEEL</span>
+              <h3>실측 인증 선순환 구조</h3>
+              <p style="font-size: 0.9rem; color: var(--text-2); margin-bottom: 14px;">화려한 허풍 대신, 2인 1조 팀원들의 실제 수창·조회수·수익 인증이 모여 도구의 정확도를 계속 높입니다.</p>
+            </div>
+            <div class="flywheel-loop">
+              <div class="flywheel-node">
+                <span>01 · 매일 실전 업로드</span>
+                2인 1조 공동 실행 &amp; 1:1 피드백 적용
+              </div>
+              <div class="flywheel-node">
+                <span>02 · 실측 데이터 회수</span>
+                조회수 폭발 포맷 및 CTR 5%+ 패턴 추출
+              </div>
+              <div class="flywheel-node">
+                <span>03 · 레이더 툴 즉시 반영</span>
+                검증된 1~3위 칼카피 템플릿 전체 구독자 공유
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Demo Tabs -->
+    <section id="demo">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker mono">INTERACTIVE PLATFORM DEMO</span>
+          <h2 class="section-title">하나의 소재로 4대 플랫폼을 장악하는 실제 아웃풋</h2>
+          <p class="section-desc">
+            아래 탭을 눌러 각 플랫폼 규격에 맞춰 변환되는 화면 구조와 원클릭 칼카피 프롬프트 예시를 직접 확인해 보세요.
+          </p>
+        </div>
+
+        <div class="demo-shell">
+          <div class="tab-bar" role="tablist" aria-label="플랫폼별 프리뷰 탭">
+            <button type="button" class="tab-btn active" role="tab" aria-selected="true" onclick="selectDemoTab('longform', this)">유튜브 롱폼 (8~15분)</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" onclick="selectDemoTab('shorts', this)">쇼츠 / 쇼핑 연동</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" onclick="selectDemoTab('insta', this)">인스타 8장 캐러셀</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" onclick="selectDemoTab('clip', this)">틱톡 / 네이버 클립</button>
+          </div>
+
+          <div class="demo-grid">
+            <div class="demo-visual">
+              <div class="mockup-stage" id="demoMockupStage"></div>
+              <div class="spec-tags" id="demoTags"></div>
+            </div>
+
+            <div class="demo-spec">
+              <div>
+                <h3 id="demoTitle"></h3>
+                <p id="demoDesc"></p>
+              </div>
+
+              <div class="prompt-box">
+                <div class="prompt-box-top">
+                  <span>1클릭 100% 칼카피 프롬프트 샘플</span>
+                  <button type="button" class="copy-mini-btn" onclick="copyCurrentDemoPrompt()">프롬프트 복사</button>
+                </div>
+                <pre class="prompt-code" id="demoPromptCode"></pre>
+              </div>
+
+              <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+                <span style="font-size:0.84rem; color:var(--text-2);" id="demoDeliverable"></span>
+                <button type="button" class="btn btn-outline btn-sm" onclick="openConsultModal('툴 시연 &amp; 맞춤 상담')">실제 툴 화면 상담받기</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker mono">SUBSCRIPTION PLAN</span>
+          <h2 class="section-title">수백만 원 강의 대신, 매일 일하는 툴과 팀을 구독하세요</h2>
+          <p class="section-desc">
+            필요한 건 거창한 이론 강의가 아니라 오늘 바로 올릴 검증된 소재, 복사해서 쓰는 프롬프트, 막힐 때 고쳐주는 피드백입니다.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="pricing-card">
+            <span class="pricing-badge">ALL-IN-ONE CREATOR SUBSCRIPTION</span>
+            <h3 style="font-size: 1.45rem; font-weight: 800;">30일 수창 완성 · 100% 칼카피 툴 올인원 구독</h3>
+            <div class="price-row">
+              <span class="price-amount display">월 300,000원</span>
+              <span class="price-unit">/ 월 구독 · 약정 없음</span>
+            </div>
+            <p style="font-size: 0.92rem; color: var(--text-2);">
+              매일 업데이트되는 1~3위 칼카피 소재 레이더부터 공동 에셋 100종+, 2인 1조 &amp; 1:1 영상 피드백까지 모두 포함됩니다.
+            </p>
+
+            <ul class="pricing-list">
+              <li><span class="check-dot">✓</span><span>자체 소재 레이더 툴 무제한 이용</span></li>
+              <li><span class="check-dot">✓</span><span>1클릭 칼카피 프롬프트 &amp; .txt 다운로드</span></li>
+              <li><span class="check-dot">✓</span><span>1코스(30일 수창) + 2코스(다채널 확장)</span></li>
+              <li><span class="check-dot">✓</span><span>제미나이 파티원 월 5만 원 가동 세팅</span></li>
+              <li><span class="check-dot">✓</span><span>효과음 100종+ · 모션 · 썸네일 에셋 창고</span></li>
+              <li><span class="check-dot">✓</span><span>2인 1조 배정 + 1:1 채팅방 영상 피드백</span></li>
+            </ul>
+
+            <div class="pricing-cta-group">
+              <button type="button" class="btn btn-gold" onclick="openConsultModal('크몽 월 30만 원 구독 신청')">크몽 공식 상품으로 신청하기</button>
+              <button type="button" class="btn btn-primary" onclick="openConsultModal('1:1 상담 &amp; 체험 문의')">1:1 맞춤 상담 신청</button>
+            </div>
+          </div>
+
+          <aside class="cost-compare-card" aria-label="비용 구조 비교">
+            <div>
+              <span class="section-kicker mono" style="margin-bottom:6px;">COST TRANSPARENCY</span>
+              <h3 style="font-size: 1.22rem; font-weight: 800; margin-bottom: 8px;">실제 운영 비용 구조</h3>
+              <p style="font-size: 0.9rem; color: var(--text-2);">
+                구독료 외에 매달 수십만 원짜리 유료 툴을 추가로 결제하게 만들지 않습니다.
+              </p>
+            </div>
+
+            <div style="display:flex; flex-direction:column; gap:11px;">
+              <div class="compare-row">
+                <div class="compare-label">일반 고가 강의 + 외주 편집 + 유료 툴 난립</div>
+                <div class="compare-val" style="color:var(--text-2);">월 150만 ~ 300만 원+ (감으로 시행착오)</div>
+              </div>
+              <div class="compare-row highlight">
+                <div class="compare-label">TubeAuto Pro 올인원 구독 + AI 세팅</div>
+                <div class="compare-val">월 30만 원 구독 + 제미나이 파티원 월 5만 원</div>
+              </div>
+              <div class="compare-row">
+                <div class="compare-label">예상 손익분기 및 확장 목표</div>
+                <div class="compare-val" style="color:var(--gold-bright);">30일 수창(YPP) → 쇼핑·다국어·클립 수익 확장</div>
+              </div>
+            </div>
+
+            <div style="font-size: 0.82rem; color: var(--text-3); line-height: 1.6;">
+              * 초기 합류 시 현재 가동 중인 추천 카테고리 1~3위 프롬프트 &amp; 효과음 100종 에셋 팩이 즉시 열립니다.
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker mono">FREQUENTLY ASKED QUESTIONS</span>
+          <h2 class="section-title">자주 묻는 질문</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button type="button" class="faq-q" onclick="toggleFaq(this)">
+              <span>Q1. 영상 제작이나 AI 툴이 처음이어도 30일 내 수창(YPP)을 노릴 수 있나요?</span>
+              <span class="faq-chevron">+</span>
+            </button>
+            <div class="faq-a">
+              네. 1코스(0~30일)는 ‘창작 감각’이 아니라 ‘검증된 포맷의 실행’에 집중하도록 설계되어 있습니다. 매일 레이더 툴에서 1~3위 소재와 1클릭 프롬프트를 복사해 그대로 대입하고, 1:1 채팅방에서 0.00초 훅·썸네일·호흡 피드백을 바로 받아 수정하기 때문에 초보자도 시행착오를 크게 줄일 수 있습니다.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" onclick="toggleFaq(this)">
+              <span>Q2. 구독료 월 30만 원 외에 추가로 드는 AI 비용이 큰가요?</span>
+              <span class="faq-chevron">+</span>
+            </button>
+            <div class="faq-a">
+              고가 유료 영상 생성 API를 무작정 쓰게 하지 않습니다. 「제미나이 파티원 월 5만 원 계정 1개」로 대본·프롬프트·메타데이터와 기본 워크플로우가 돌아가도록 세팅 가이드를 제공하며, 공동 효과음 100종+와 모션 카드·썸네일 공식은 구독 안에 모두 무료 포함됩니다.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" onclick="toggleFaq(this)">
+              <span>Q3. 다른 구독자들과 소재가 겹쳐 저작권이나 재사용 콘텐츠 문제가 생기지 않나요?</span>
+              <span class="faq-chevron">+</span>
+            </button>
+            <div class="faq-a">
+              레이더 툴은 단순 통짜 복제 소스가 아니라, 공정이용·공공기록·자체 모션 결합이 가능한 안전 소재만 필터링해 ‘안전도 지표’를 함께 표시합니다. 또한 원형 구조와 전개 호흡을 칼카피하되 1인칭 구어체 변주와 자체 3단 썸네일·에셋 조합을 적용해 채널별 고유성을 유지하도록 1:1 피드백으로 검수합니다.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" onclick="toggleFaq(this)">
+              <span>Q4. 1코스 수창 달성 후 2코스에서는 무엇을 확장하게 되나요?</span>
+              <span class="faq-chevron">+</span>
+            </button>
+            <div class="faq-a">
+              수창 승인 직후부터는 광고 단가와 전환을 동시에 키우는 2코스로 넘어갑니다. 유튜브 쇼핑(가격 비공개+상품 태그) 연동, RPM 상위 10개국 다국어 자막·메타데이터 확장, 인스타그램 비팔로워 도달용 8장 풀블리드 캐러셀, 틱톡·네이버 클립 62초+ 브랜드커넥트까지 하나의 소재로 다채널 수익화를 연결합니다.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" onclick="toggleFaq(this)">
+              <span>Q5. 2인 1조 운영과 1:1 피드백은 어떻게 진행되나요?</span>
+              <span class="faq-chevron">+</span>
+            </button>
+            <div class="faq-a">
+              혼자 작업하면 3일 만에 흐지부지되기 쉽기 때문에, 비슷한 목표 속도를 가진 파트너와 2인 1조 소그룹을 구성해 매일 실행 현황을 인증합니다. 동시에 개인별 1:1 채팅방을 통해 업로드 전 썸네일·초반 15초 후킹·자막 가독성을 직접 점검받고 즉시 교정할 수 있습니다.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" onclick="toggleFaq(this)">
+              <span>Q6. 구독 신청 및 해지는 어떻게 하나요?</span>
+              <span class="faq-chevron">+</span>
+            </button>
+            <div class="faq-a">
+              크몽 공식 상품 또는 아래 1:1 상담 신청을 통해 현재 운영하려는 채널 방향을 간단히 확인한 뒤 즉시 시작하실 수 있습니다. 월 단위 구독 모델이며 장기 약정 없이 원하시는 시점에 자유롭게 해지할 수 있습니다.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Band -->
+    <section style="padding-top: 20px;">
+      <div class="container">
+        <div class="cta-band">
+          <div>
+            <h2>오늘 올라온 1~3위 칼카피 소재부터 바로 받아보세요</h2>
+            <p>감으로 버티는 한 달을 끝내고, 데이터·원클릭 툴·2인 1조 피드백으로 30일 수창을 완성할 차례입니다.</p>
+          </div>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <button type="button" class="btn btn-gold" onclick="openConsultModal('크몽 월 30만 원 구독 신청')">크몽으로 바로 신청</button>
+            <button type="button" class="btn btn-primary" onclick="openConsultModal('1:1 상담 신청')">1:1 채팅 상담하기</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong class="display" style="color:var(--text-1);">TUBEAUTO PRO</strong>
+        <span style="margin-left:10px;">© 2026 TubeAuto Pro. All rights reserved.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#features">핵심 기능</a>
+        <a href="#roadmap">1·2코스 로드맵</a>
+        <a href="#demo">플랫폼 데모</a>
+        <a href="#pricing">월 30만 구독</a>
+        <a href="./llms.txt">llms.txt</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 1:1 Consultation Modal -->
+  <div id="consultModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalHeading">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modalHeading">1:1 상담 &amp; 구독 신청</h3>
+        <button type="button" class="modal-close" aria-label="닫기" onclick="closeConsultModal()">✕</button>
+      </div>
+      <p style="font-size:0.88rem; color:var(--text-2); margin-bottom:16px; word-break:keep-all;">
+        아래 항목을 선택하시면 크몽 메시지·1:1 상담방에 바로 붙여넣기 할 수 있는 맞춤 신청서가 자동 생성됩니다.
+      </p>
+      <div class="form-group">
+        <label for="consultGoal">주력 목표 플랫폼</label>
+        <select id="consultGoal" class="form-control">
+          <option value="유튜브 롱폼 (30일 YPP 수창 집중)">유튜브 롱폼 (30일 YPP 수창 집중)</option>
+          <option value="유튜브 쇼츠 + 쇼핑 태그 수익화">유튜브 쇼츠 + 쇼핑 태그 수익화</option>
+          <option value="인스타 8장 캐러셀 + 릴스 퍼널">인스타 8장 캐러셀 + 릴스 퍼널</option>
+          <option value="틱톡 / 네이버 클립 멀티유즈">틱톡 / 네이버 클립 멀티유즈</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="consultStage">현재 운영 경험</label>
+        <select id="consultStage" class="form-control">
+          <option value="신규 채널 시작 (첫 수창 도전)">신규 채널 시작 (첫 수창 도전)</option>
+          <option value="기존 채널 보유 (조회수 정체 돌파)">기존 채널 보유 (조회수 정체 돌파)</option>
+          <option value="수창 완료 후 2코스 확장 희망">수창 완료 후 2코스 확장 희망</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="consultNote">전달하실 질문 (선택)</label>
+        <input id="consultNote" type="text" class="form-control" placeholder="예: 하루 2시간 투입 가능한데 추천 카테고리가 궁금합니다" />
+      </div>
+      <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:18px;">
+        <button type="button" class="btn btn-primary" style="flex:1;" onclick="copyConsultTemplate()">신청서 양식 복사하기</button>
+        <a href="https://kmong.com" target="_blank" rel="noopener noreferrer" class="btn btn-gold" style="flex:1;">크몽 바로가기</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const SAMPLE_PROMPTS = {
+      geo: `[100% 칼카피 프롬프트 · 글로벌 롱폼 1위]
+- 타겟 포맷: 12~15분 가로 16:9 CTV 브리핑
+- 0.00~15.00초 훅: 설명문 금지, 핵심 사건 현장음 + 충격 수치 1줄 직결
+- 전개 구조: 도입 반전(0~45초) → 3막 원인/파장 비교 → 1인칭 구어체 반복 리듬
+- 썸네일: 3단 극대비(얼빡 75% 인물 + 오브젝트 1개 + 4~6자 2줄)
+- 다국어 확장: RPM TOP 10개국 자막(.srt) 동시 생성`,
+      shorts: `[100% 칼카피 프롬프트 · 쇼츠/쇼핑 2위]
+- 타겟 포맷: 35~48초 세로 9:16 고리텐션 숏폼
+- 0.00초 오프닝: 무공백 펀치라인 + 효과음(pop/swoosh) 타격
+- 본편 리듬: 1.8초 컷 전환 + 핵심 비교 자막 중앙 황금존 고정
+- 아웃트로: 전염성 리액션 사운드 + 유튜브 쇼핑 상품 태그 100% 부착`,
+      insta: `[100% 칼카피 프롬프트 · 인스타 8장 캐러셀 3위]
+- 타겟 포맷: 1080x1350 (4:5) 8장 풀블리드 호기심 캐러셀
+- 1~2장: 비팔로워 시선 강탈 문제 제기 + 시각적 비교 다이어그램
+- 3~6장: 체감 비유 4단계 풀이 (전문용어 0% 생활 번역)
+- 7~8장: 저장·공유 유도 요약 카드 + 프로필 링크/DM 자동 전환 안내`
+    };
+
+    const DEMO_DATA = {
+      longform: {
+        title: "유튜브 롱폼 (8~15분 CTV 표준 · 미드롤 수익 극대화)",
+        desc: "구독자 대비 조회수 5배 이상 폭발한 해외·국내 1~3위 롱폼의 서사 구조와 호흡만 추출해 1인칭 구어체 말대본으로 재구성합니다.",
+        tags: ["1920×1080 16:9", "0.00초 무공백 훅", "3단 극대비 썸네일", "10개국 다국어 자막"],
+        deliverable: "산출물: 말대본 + 1:1 샷리스트 + 3단 썸네일 + 10개국 .srt",
+        prompt: SAMPLE_PROMPTS.geo,
+        stageHtml: `
+          <div class="mockup-header">
+            <span class="mockup-chip">16:9 LONGFORM · 12m 40s</span>
+            <span class="mono">AVD TARGET 58%+</span>
+          </div>
+          <div class="mockup-body">
+            <div class="mockup-thumb-preview">
+              <div class="line1">지금 당장 멈춰야 할</div>
+              <div class="line2">충격의 3가지 수치 공개</div>
+            </div>
+          </div>
+          <div>
+            <div style="font-size:0.75rem; color:var(--text-3); margin-bottom:6px;">타임라인 컷 배합 (0초 훅 → 핵심 전개 → 미드롤)</div>
+            <div class="mockup-timeline">
+              <div class="tl-seg hook" title="0~15초 훅"></div>
+              <div class="tl-seg mid" title="본편 3막"></div>
+              <div class="tl-seg cta" title="엔딩 직결"></div>
+            </div>
+          </div>
+        `
+      },
+      shorts: {
+        title: "유튜브 쇼츠 / 쇼핑 태그 연동 (고리텐션 + 전환형)",
+        desc: "25~62초 구간에서 이탈을 막는 컷 리듬과 상단 2줄 타이포를 표준화하고, 수창 이후에는 유튜브 쇼핑 상품 태그를 자동 연계합니다.",
+        tags: ["1080×1920 9:16", "25~62초 하이브리드", "공식 쇼핑 태그", "SFX 100종+ 적용"],
+        deliverable: "산출물: 쇼츠 컷본 + 상단 타이포 + 쇼핑 상품 매칭 가이드",
+        prompt: SAMPLE_PROMPTS.shorts,
+        stageHtml: `
+          <div class="mockup-header">
+            <span class="mockup-chip">9:16 SHORTS + SHOPPING</span>
+            <span class="mono">RETENTION 94%</span>
+          </div>
+          <div class="mockup-body">
+            <div class="mockup-thumb-preview" style="border-color: rgba(0,255,136,0.4);">
+              <div class="line1">아직도 제값 주고 사세요?</div>
+              <div class="line2">0.5초 만에 끝나는 비교</div>
+            </div>
+          </div>
+          <div style="display:flex; justify-content:space-between; font-size:0.78rem; color:var(--gold-bright);">
+            <span>✓ 0.00초 훅 SFX 타격</span>
+            <span>✓ 공식 쇼핑 스티커 부착</span>
+          </div>
+        `
+      },
+      insta: {
+        title: "인스타그램 8장 풀블리드 호기심 캐러셀 (비팔로워 폭발)",
+        desc: "단조로운 카드뉴스가 아니라 1장부터 8장까지 끝까지 넘기게 만드는 호기심 아크와 저장·DM 전환 퍼널을 자동 설계합니다.",
+        tags: ["1080×1350 4:5", "8장 풀블리드", "비팔로워 도달 극대화", "DM 자동 전환"],
+        deliverable: "산출물: 8장 슬라이드 카피 + 레이아웃 프롬프트 + DM 문구",
+        prompt: SAMPLE_PROMPTS.insta,
+        stageHtml: `
+          <div class="mockup-header">
+            <span class="mockup-chip">IG 8-SLIDE CAROUSEL</span>
+            <span class="mono">SAVE RATE 11.8%</span>
+          </div>
+          <div class="mockup-body carousel-strip">
+            <div class="slide-mini"><b>01</b>시선 강탈 훅</div>
+            <div class="slide-mini"><b>02~03</b>오해 깨기</div>
+            <div class="slide-mini"><b>04~06</b>핵심 비교</div>
+            <div class="slide-mini"><b>07~08</b>저장 &amp; DM</div>
+          </div>
+          <div style="font-size:0.78rem; color:var(--text-2);">
+            한 번 만든 롱폼/쇼츠 주제를 8장 캐러셀로 1초 재가공
+          </div>
+        `
+      },
+      clip: {
+        title: "틱톡 / 네이버 클립 (62초+ 리워드 & 브랜드커넥트)",
+        desc: "리워드 정산 기준인 62초 이상 규격에 맞춰 호흡을 재편집하고, 네이버 클립과 브랜드커넥트 수익 링크까지 한 번에 연결합니다.",
+        tags: ["62.00초+ 리워드 규격", "원곡 CID 0% 클린", "네이버 브랜드커넥트", "분산 시간차 출격"],
+        deliverable: "산출물: 62초+ 클린 컷본 + 클립용 요약 제목/태그 세트",
+        prompt: `[100% 칼카피 프롬프트 · 틱톡/네이버 클립 62초+]
+- 길이 규격: 정확히 62.20~68.00초 (리워드 정산 하한선 준수)
+- 음원 처리: 저작권 원곡 0% 제거 → 현장음 + 클린 BGM + 고가독성 자막
+- 수익 연동: 네이버 클립 브랜드커넥트 상품 링크 & 골든타임 6회 분산 발행`,
+        stageHtml: `
+          <div class="mockup-header">
+            <span class="mockup-chip">62s+ REWARD CLIP</span>
+            <span class="mono">CID CLEAN 100%</span>
+          </div>
+          <div class="mockup-body">
+            <div class="mockup-thumb-preview">
+              <div class="line1">62초+ 리워드 완전 정복</div>
+              <div class="line2">클립 · 틱톡 동시 출격</div>
+            </div>
+          </div>
+          <div style="display:flex; justify-content:space-between; font-size:0.78rem; color:var(--emerald);">
+            <span>✓ 62.00초+ 정밀 컷팅</span>
+            <span>✓ 브랜드커넥트 연동 완료</span>
+          </div>
+        `
+      }
+    };
+
+    let currentTabKey = "longform";
+
+    function selectDemoTab(key, btnEl) {
+      currentTabKey = key;
+      document.querySelectorAll(".tab-btn").forEach(b => {
+        b.classList.remove("active");
+        b.setAttribute("aria-selected", "false");
+      });
+      if (btnEl) {
+        btnEl.classList.add("active");
+        btnEl.setAttribute("aria-selected", "true");
+      }
+      const data = DEMO_DATA[key];
+      document.getElementById("demoTitle").textContent = data.title;
+      document.getElementById("demoDesc").textContent = data.desc;
+      document.getElementById("demoPromptCode").textContent = data.prompt;
+      document.getElementById("demoDeliverable").textContent = data.deliverable;
+      document.getElementById("demoMockupStage").innerHTML = data.stageHtml;
+      document.getElementById("demoTags").innerHTML = data.tags
+        .map(t => `<span class="spec-tag">${t}</span>`)
+        .join("");
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      toast.textContent = msg;
+      toast.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => toast.classList.remove("show"), 2400);
+    }
+
+    function copyText(txt, label) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(() => showToast(label)).catch(() => fallbackCopy(txt, label));
+      } else {
+        fallbackCopy(txt, label);
+      }
+    }
+
+    function fallbackCopy(txt, label) {
+      const ta = document.createElement("textarea");
+      ta.value = txt;
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast(label);
+      } catch (e) {
+        showToast("복사 권한을 확인해 주세요");
+      }
+      document.body.removeChild(ta);
+    }
+
+    function copySamplePrompt(key) {
+      copyText(SAMPLE_PROMPTS[key], "✓ 100% 칼카피 프롬프트가 클립보드에 복사되었습니다");
+    }
+
+    function copyCurrentDemoPrompt() {
+      copyText(DEMO_DATA[currentTabKey].prompt, "✓ 선택한 플랫폼 칼카피 프롬프트가 복사되었습니다");
+    }
+
+    function downloadSampleTxt() {
+      const content = [
+        "=== TubeAuto Pro · 오늘의 1~3위 100% 칼카피 프롬프트 팩 (샘플) ===",
+        "",
+        SAMPLE_PROMPTS.geo,
+        "",
+        SAMPLE_PROMPTS.shorts,
+        "",
+        SAMPLE_PROMPTS.insta
+      ].join("\n");
+      const blob = new Blob([content], { type: "text/plain;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "tubeauto_top3_kalcopy_prompts_sample.txt";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("✓ .txt 프롬프트 일괄 파일이 다운로드되었습니다");
+    }
+
+    function toggleFaq(btn) {
+      const item = btn.closest(".faq-item");
+      item.classList.toggle("open");
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById("mobileMenu").classList.toggle("open");
+    }
+
+    function openConsultModal(titleText) {
+      document.getElementById("modalHeading").textContent = titleText || "1:1 상담 & 구독 신청";
+      document.getElementById("consultModal").classList.add("open");
+    }
+
+    function closeConsultModal() {
+      document.getElementById("consultModal").classList.remove("open");
+    }
+
+    function copyConsultTemplate() {
+      const goal = document.getElementById("consultGoal").value;
+      const stage = document.getElementById("consultStage").value;
+      const note = document.getElementById("consultNote").value.trim() || "없음";
+      const msg = [
+        "[TubeAuto Pro 월 30만 원 · 30일 수창 구독 상담 신청]",
+        `- 희망 플랫폼: ${goal}`,
+        `- 현재 단계: ${stage}`,
+        `- 문의 내용: ${note}`
+      ].join("\n");
+      copyText(msg, "✓ 맞춤 상담 신청서가 복사되었습니다. 상담창에 붙여넣어 주세요!");
+    }
+
+    document.getElementById("consultModal").addEventListener("click", function (e) {
+      if (e.target === this) closeConsultModal();
+    });
+
+    selectDemoTab("longform", document.querySelector(".tab-btn"));
+  </script>
+</body>
+</html>
